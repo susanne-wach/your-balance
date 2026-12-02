@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Your Balance//Winter 2026//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Abend mit Susanne · 8. Dezember 2026
+X-WR-TIMEZONE:Europe/Vienna
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261208T1900-erste@your-balance.at
+DTSTAMP:20261202T133957Z
+DTSTART;TZID=Europe/Vienna:20261208T190000
+DTEND;TZID=Europe/Vienna:20261208T193000
+SUMMARY:Kostenloser Abend mit Susanne · Die erste Tür
+DESCRIPTION:Der erste Raum des Winterhauses\, dein Los der Nacht und die 
+ 13 Wünsche. Leg dir Papier\, Stift und eine Kerze bereit. 30 Minuten\, l
+ ive über Zoom\, mit Aufzeichnung. Dein Einlass öffnet um 18:45 Uhr: htt
+ ps://your-balance.at/erste-tuer-einlass.html Vorname und E-Mail eintragen
+ \, dann öffnet sich der Zoom-Raum. Fragen: susanne@your-balance.at
+LOCATION:Online über Zoom
+URL:https://your-balance.at
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:In einer Stunde: Kostenloser Abend mit Susanne · Die erste T
+ ür
+END:VALARM
+END:VEVENT
+END:VCALENDAR
