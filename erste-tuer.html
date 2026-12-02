@@ -61,7 +61,7 @@
             <img src="https://your-balance.at/assets/images/logo-neu-quer-dunkel.webp" alt="Your Balance · Susanne Wachter" class="h-12 w-auto mx-auto mb-6">
             <p class="text-xs text-gold uppercase tracking-[0.25em] mb-3" id="state-label">Dienstag, 8. Dezember 2026 · 19:00 Uhr · live über Zoom</p>
             <h1 class="text-3xl md:text-4xl font-serif font-light text-cream-soft leading-tight">Die erste Tür.</h1>
-            <p class="text-roseWarm font-serif italic text-lg mt-3">Ein kostenloser Abend im Winterhaus, bevor die Rauhnächte beginnen. 30 Minuten mit Susanne, mit Aufzeichnung.</p>
+            <p class="text-roseWarm font-serif italic text-lg mt-3">Ein kostenloser Abend im Winterhaus, bevor die Rauhnächte beginnen. 30 Minuten mit Susanne, live über Zoom.</p>
             <div class="gold-divider"></div>
 
             <div class="flex justify-center gap-2 md:gap-3 mb-7" id="countdown">
@@ -76,7 +76,7 @@
                     <p class="text-sm text-gold uppercase tracking-widest mb-2">Was dich erwartet</p>
                     <p class="text-sm text-cream-soft/90 leading-relaxed mb-2"><span class="text-gold">✦</span>&nbsp; Warum die Rauhnächte allein so oft am 27. Dezember enden, und was sie trägt.</p><p class="text-sm text-cream-soft/90 leading-relaxed mb-2"><span class="text-gold">✦</span>&nbsp; Wir gehen gemeinsam durch den ersten Raum des Winterhauses: zehn Minuten in meiner Stimme, eine Frage, drei Zeilen von dir.</p><p class="text-sm text-cream-soft/90 leading-relaxed mb-2"><span class="text-gold">✦</span>&nbsp; Du bekommst deine Botschaft für die erste Rauhnacht.</p><p class="text-sm text-cream-soft/90 leading-relaxed mb-2"><span class="text-gold">✦</span>&nbsp; Ich zeige dir, wie du deine 13 Wünsche anlegst.</p><p class="text-sm text-cream-soft/75 leading-relaxed mt-3">Am Ende siehst du das Winterhaus von innen, mit Zeit für deine Fragen.</p>
                 </div>
-                <p class="text-cream-soft/90 font-light leading-relaxed mb-5" id="lead-text">Trag dich ein, dann bekommst du deinen Einlass in den Zoom-Raum sofort per Mail und am Mittwoch die Aufzeichnung.</p>
+                <p class="text-cream-soft/90 font-light leading-relaxed mb-5" id="lead-text">Trag dich ein, dann bekommst du deinen Einlass in den Zoom-Raum sofort per Mail.</p>
                 <form method="POST" action="https://your-balance61093.activehosted.com/proc.php" id="_form_54_" class="_form _form_54 _inline-form _dark max-w-md mx-auto text-left" novalidate data-styles-version="5">
                     <input type="hidden" name="u" value="54" />
                     <input type="hidden" name="f" value="54" />
@@ -109,7 +109,7 @@
                     <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
                 </div>
                 <p class="text-2xl font-serif font-light">Du bist dabei<span id="name-gruss"></span>.</p>
-                <p class="text-cream-soft/90 font-light leading-relaxed mt-4" id="danke-text">Dein Einlass in den Zoom-Raum ist auf dem Weg in dein Postfach, am Dienstag schicke ich ihn dir noch einmal. Er öffnet um 18:45 Uhr. Die Aufzeichnung kommt am Mittwoch danach. Schau bitte kurz im Spam-Ordner nach, falls nichts ankommt.</p>
+                <p class="text-cream-soft/90 font-light leading-relaxed mt-4" id="danke-text">Dein Einlass in den Zoom-Raum ist auf dem Weg in dein Postfach, am Dienstag schicke ich ihn dir noch einmal. Er öffnet um 18:45 Uhr. Schau bitte kurz im Spam-Ordner nach, falls nichts ankommt.</p>
                 <a href="erste-tuer.ics" class="inline-flex mt-6 h-12 px-7 gold-button font-medium text-sm tracking-widest uppercase rounded-full items-center justify-center">In den Kalender eintragen</a>
                 <p class="text-xs text-cream-soft/60 mt-3">Apple, Outlook, Google. Mit Erinnerung eine Stunde vorher.</p>
                 <p class="text-sm text-cream-soft/85 font-light leading-relaxed mt-7">Leg dir für den Abend ein Blatt Papier, einen Stift und eine Kerze bereit. Dieser Abend gehört dir.</p>
@@ -130,9 +130,8 @@
       document.getElementById("countdown").style.display="none";
       document.getElementById("state-label").textContent="Der Abend war am Dienstag, 8. Dezember";
       if(ej) ej.style.display="none";
-      if(an && dk && dk.style.display==="none") an.style.display="block";
-      if(lt) lt.textContent="Der Abend ist vorbei. Trag dich ein, dann bekommst du die Aufzeichnung per Mail. Sie bleibt bis Dienstag, 15. Dezember, offen.";
-      if(dt) dt.textContent="Die Aufzeichnung kommt per Mail zu dir, sobald sie bereitliegt. Schau bitte kurz im Spam-Ordner nach, falls nichts ankommt.";
+      if(an) an.style.display="none";
+      if(lt) lt.textContent="Der Abend war am Dienstag, 8. Dezember, live über Zoom. Er ist vorbei.";
       clearInterval(iv); return;
     }
     if(diff <= 900000){
