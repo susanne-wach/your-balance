@@ -24,15 +24,16 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261208T1900-erste@your-balance.at
-DTSTAMP:20261202T133957Z
+DTSTAMP:20261202T143851Z
 DTSTART;TZID=Europe/Vienna:20261208T190000
 DTEND;TZID=Europe/Vienna:20261208T193000
 SUMMARY:Kostenloser Abend mit Susanne · Die erste Tür
-DESCRIPTION:Der erste Raum des Winterhauses\, dein Los der Nacht und die 
- 13 Wünsche. Leg dir Papier\, Stift und eine Kerze bereit. 30 Minuten\, l
- ive über Zoom\, mit Aufzeichnung. Dein Einlass öffnet um 18:45 Uhr: htt
- ps://your-balance.at/erste-tuer-einlass.html Vorname und E-Mail eintragen
- \, dann öffnet sich der Zoom-Raum. Fragen: susanne@your-balance.at
+DESCRIPTION:Der erste Raum des Winterhauses\, deine Botschaft für die er
+ ste Rauhnacht und die 13 Wünsche. Leg dir Papier\, Stift und eine Kerze 
+ bereit. 30 Minuten\, live über Zoom\, mit Aufzeichnung. Dein Einlass öf
+ fnet um 18:45 Uhr: https://your-balance.at/erste-tuer-einlass.html Vornam
+ e und E-Mail eintragen\, dann öffnet sich der Zoom-Raum. Fragen: susanne
+ @your-balance.at
 LOCATION:Online über Zoom
 URL:https://your-balance.at
 STATUS:CONFIRMED
