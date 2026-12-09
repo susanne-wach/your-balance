@@ -102,7 +102,24 @@
             </div>
 
             <div id="vorbei" style="display:none;">
-                <p class="text-cream-soft/90 font-light leading-relaxed">Der Abend war am Dienstag, 8. Dezember, live über Zoom. Er ist vorbei. Danke, wenn du dabei warst.</p>
+                <p class="text-cream-soft/90 font-light leading-relaxed mb-6">Der Abend war am Dienstag, 8. Dezember, live über Zoom. Danke, wenn du dabei warst. Das Haus, um das es ging, siehst du hier in einer Minute.</p>
+                <div class="mx-auto mb-3" style="max-width:300px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid rgba(207,172,94,.45);box-shadow:0 24px 60px rgba(0,0,0,.45);background:#19132f;">
+                    <video controls playsinline preload="none" poster="https://your-balance.at/assets/images/winterhaus/blick-ins-haus-poster.jpg" style="display:block;width:100%;height:100%;object-fit:cover;"><source src="https://your-balance.at/assets/video/winterhaus-blick-ins-haus.mp4" type="video/mp4">Dein Browser kann das Video nicht abspielen.</video>
+                </div>
+                <p class="text-xs text-gold mb-7">Eine Minute mit Ton: Das alles wartet in deinem Winterhaus</p>
+                <div class="text-left bg-gold/10 border border-gold/20 rounded-2xl px-6 py-5">
+                    <p class="text-sm text-gold uppercase tracking-widest mb-2">Das Winterhaus</p>
+                    <p class="text-sm text-cream-soft/90 leading-relaxed">Die Rauhnächte, durch die dich jemand begleitet: dein Reading vor der ersten Nacht, drei Abende live mit mir, zwölf Nächte mit je zehn Minuten in meiner Stimme, dazu das Los der Nacht, dein Traumbuch und die Dreikönigstür am 6. Januar. Neu sind zwei Wege durch das Haus, Liebe und Ruhe, mit einer eigenen Frage und einer Meditation von mir in jeder Nacht. <span class="haus-frist">Die Anmeldung ist bis Donnerstag, 10. Dezember, offen, weil dein Reading vor der ersten Nacht stattfindet.</span></p>
+                    <a href="https://your-balance.thrivecart.com/winterhaus/?utm_source=abend&utm_medium=einlass&utm_campaign=erste-tuer" target="_blank" rel="noopener" class="haus-knopf inline-flex mt-4 h-12 px-7 gold-button font-medium text-sm tracking-widest uppercase rounded-full items-center justify-center">Zum Winterhaus</a>
+                </div>
+                <script>
+                  function hausFrist(jetzt){
+                    if(jetzt < new Date("2026-12-11T00:00:00+01:00").getTime()) return;
+                    document.querySelectorAll(".haus-frist").forEach(function(e){ e.textContent = "Die Anmeldung war bis Donnerstag, 10. Dezember, offen."; });
+                    document.querySelectorAll(".haus-knopf").forEach(function(e){ e.style.display = "none"; });
+                  }
+                  hausFrist(Date.now());
+                </script>
             </div>
 
             <p class="text-xs text-cream-soft/60 font-light mt-9 leading-relaxed"><span id="freu">Ich freue mich auf dich.<br></span>Von Herzen, Susanne · Your Balance</p>
@@ -122,6 +139,7 @@
       document.getElementById("countdown").style.display="none";
       label.textContent = "Der Abend war am Dienstag, 8. Dezember";
       var fr=document.getElementById("freu"); if(fr) fr.style.display="none";
+      var ut=document.querySelector("h1 + p"); if(ut) ut.textContent="Ein Abend im Winterhaus, bevor die Rauhnächte beginnen.";
       zeig("vorbei"); clearInterval(iv); return;
     }
     else if(diff <= 0){
