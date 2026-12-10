@@ -1,0 +1,514 @@
+<!-- ════════════════════════════════════════════════════════════════════════
+     DAS WINTERHAUS · Verkaufsseite für ThriveCart, Produkt 151 · Neufassung vom 2.12.2026, zwei Wege ergänzt am 8.12.2026
+     Your Balance · Susanne Wachter · 290 € oder zwei Raten zu je 145 €
+     Bau: projects/begleitung-3-monate/verkaufsseite-2026-12/bau_verkaufsseite.py (nie hier von Hand ändern)
+     Einfügen unter: ThriveCart > Produkt > Checkout > Editor > Block CUSTOM HTML
+     Alle Knöpfe scrollen zu #zum-checkout (der echte Warenkorb darunter). Stimmen: nur echte Trustpilot-Bewertungen, wörtlich.
+     ════════════════════════════════════════════════════════════════════════ -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap');
+:root{
+  --cream:#F9F5EE;--cream-dark:#FFFFFF;--nude:#E7DAD5;--weiss:#FFFFFF;--gold:#CFAC5E;--gold-pale:#E9CF8E;
+  --magenta:#DD3089;--dark:#5B2A4A;--dark-mid:#6E3A5C;--text:#4A3F4E;--text-dark:#3A2E3D;--text-mid:#7E6B84;--text-light:#9C8DA2;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --gold-grad:linear-gradient(135deg,#9A7A10 0%,#C9A224 30%,#E8CE7A 60%,#C9A224 80%,#9A7A10 100%);
+  --radius:14px;--schatten:0 4px 20px rgba(91,42,74,.07);--schatten-tief:0 14px 40px rgba(91,42,74,.16);
+}
+.ybl *{box-sizing:border-box;margin:0;padding:0}
+.ybl{font-family:var(--sans);font-size:16px;line-height:1.85;color:var(--text);background:var(--cream);-webkit-font-smoothing:antialiased;width:100vw;margin-left:calc(-50vw + 50%);overflow-x:hidden}
+.ybl img{max-width:100%;height:auto;display:block}
+.ybl a{color:var(--text-dark);text-decoration:none}
+.ybl h1,.ybl h2,.ybl h3{font-family:var(--serif);font-weight:300;line-height:1.15;color:var(--text-dark)}
+.ybl h1{font-size:clamp(36px,5.2vw,60px)}
+.ybl h2{font-size:clamp(29px,4vw,46px)}
+.ybl h3{font-size:clamp(20px,2.5vw,27px);font-weight:400}
+.ybl .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.ybl .schmal{max-width:760px;margin:0 auto;padding:0 24px}
+.ybl section{padding:84px 0}
+.ybl .bg-cream{background:var(--cream)}
+.ybl .bg-cream-dark{background:var(--cream-dark)}
+.ybl .zentriert,.ybl .zentriert p,.ybl .zentriert h2,.ybl .zentriert .lead{text-align:center!important}
+.ybl .label{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;display:block}
+.ybl .lead{font-size:1.12rem;color:var(--text-mid);line-height:1.8}
+.ybl p{margin:0 0 1rem}
+.ybl .cta-primaer{display:inline-block;font-family:var(--sans)!important;font-weight:700;font-size:1rem;text-decoration:none!important;border-radius:100px;padding:17px 38px;text-align:center;line-height:1.35;letter-spacing:.3px;cursor:pointer;border:none;background:var(--gold-grad);color:var(--dark)!important;box-shadow:0 10px 26px rgba(154,122,16,.32);transition:transform .15s ease,box-shadow .15s ease}
+.ybl .cta-primaer:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(154,122,16,.42)}
+.ybl .cta-leise{display:inline-block;font-family:var(--sans)!important;font-weight:600;font-size:.95rem;text-decoration:none!important;border-radius:100px;padding:15px 30px;text-align:center;border:1px solid var(--gold);color:var(--dark)!important;background:transparent}
+.ybl .mikro-trust{font-size:.86rem;color:var(--text-light);margin-top:14px;letter-spacing:.2px}
+.ybl .kopf{background:var(--dark);border-bottom:1px solid rgba(207,172,94,.3)}
+.ybl .kopf .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:18px}
+.ybl .logo-link{display:inline-block;text-decoration:none!important;cursor:pointer;line-height:0}
+.ybl .logo-link img{height:54px;width:auto;display:block}
+.ybl .kopf .cta-primaer{padding:11px 24px;font-size:.82rem;text-transform:uppercase;letter-spacing:1.5px;flex-shrink:0}
+@media(max-width:600px){.ybl .logo-link img{height:42px}.ybl .kopf .cta-primaer{padding:9px 18px;font-size:.72rem;letter-spacing:1px}}
+.ybl .hero{background:linear-gradient(rgba(91,42,74,.74),rgba(91,42,74,.80)),url('https://d2xsxph8kpxj0f.cloudfront.net/310519663617561957/jrAQxj7uJAShPbbCHzzA2Z/hero_bg-GShGpUEFC7g5LBMuDiDaFP.webp') center/cover no-repeat;padding:60px 0 66px}
+.ybl .hero-grid{display:flex;flex-direction:column;gap:36px;align-items:center}
+.ybl .hero-text{width:100%}
+.ybl .hero h1{margin-bottom:18px;color:var(--weiss)}
+.ybl .hero h1 em{font-style:italic;color:var(--gold-pale)}
+.ybl .hero .claim{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.5rem;color:var(--weiss);margin-bottom:18px;line-height:1.4}
+.ybl .hero-cta{display:flex;flex-direction:column;gap:12px;margin-bottom:14px}
+.ybl .hero .mikro-trust{color:rgba(255,255,255,.66)}
+.ybl .proof-strip{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
+.ybl .proof-strip span{font-size:.9rem;color:rgba(255,255,255,.78);display:flex;align-items:center;gap:8px}
+.ybl .haken{color:var(--gold);font-weight:700}
+.ybl .hero-karte-wrap{width:100%;max-width:440px}
+.ybl .termin-karte{background:rgba(255,255,255,.07);border:1px solid rgba(207,172,94,.5);border-radius:18px;padding:30px 28px 26px;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.ybl .termin-karte .label{margin-bottom:8px}
+.ybl .termin{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.ybl .termin:last-of-type{border-bottom:none}
+.ybl .termin .tag{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);line-height:1.4}
+.ybl .termin .thema{color:rgba(255,255,255,.9);font-family:var(--serif);font-size:1.35rem;line-height:1.25}
+.ybl .termin-fuss{color:rgba(255,255,255,.7);font-size:.88rem;margin:14px 0 0!important}
+.ybl .video-wrap{width:100%;max-width:340px;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.35);border:1px solid rgba(207,172,94,.5);background:#0b0a1f}
+.ybl .video-wrap video{width:100%;height:auto;display:block;aspect-ratio:9/16;background:#0b0a1f}
+.ybl .video-fuss{text-align:center!important;color:rgba(255,255,255,.7);font-size:.88rem;margin:12px 0 0!important}
+.ybl .highlight-box{background:rgba(207,172,94,.08);border:1px solid rgba(207,172,94,.32);border-radius:16px;padding:26px 28px;margin:30px 0}
+.ybl .highlight-box p{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.22rem;color:var(--text);line-height:1.5}
+.ybl .highlight-box p:last-child{margin-bottom:0}
+.ybl .highlight-box strong{font-style:normal;font-family:var(--sans);font-weight:600;font-size:1.02rem}
+.ybl .vergleich{display:grid;gap:20px;margin-top:34px}
+.ybl .vergleich-spalte{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);padding:28px;box-shadow:var(--schatten)}
+.ybl .vergleich-spalte h3{margin-bottom:14px}
+.ybl .vergleich-spalte ul{list-style:none}
+.ybl .vergleich-spalte li{padding:7px 0 7px 28px;position:relative}
+.ybl .ist li::before{content:"\2726";position:absolute;left:0;color:var(--gold)}
+.ybl .ist-nicht li::before{content:"\2013";position:absolute;left:0;color:var(--text-light);font-weight:700}
+.ybl .outcome-liste{list-style:none;margin-top:30px;display:grid;gap:14px}
+.ybl .outcome-liste li{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);padding:18px 22px 18px 56px;position:relative;box-shadow:var(--schatten)}
+.ybl .outcome-liste li::before{content:"\2726";position:absolute;left:20px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:1.15rem}
+.ybl .kern-satz{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.5rem;color:var(--text-dark);text-align:center!important;margin-top:32px;line-height:1.4}
+.ybl .phasen{display:grid;gap:20px;margin-top:36px}
+.ybl .phase{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);padding:30px 28px;box-shadow:var(--schatten);text-align:center}
+.ybl .phase .phase-label{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:6px}
+.ybl .phase h3{margin-bottom:14px;color:var(--dark)}
+.ybl .phase ul{list-style:none;display:grid;gap:6px}
+.ybl .phase li{color:var(--text-mid);font-size:.97rem}
+.ybl .zeitplan{list-style:none;margin-top:34px;display:grid;gap:12px}
+.ybl .zeitplan li{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);padding:20px 24px;box-shadow:var(--schatten);display:grid;gap:4px}
+.ybl .zeitplan .wann{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.ybl .zeitplan .was{font-family:var(--serif);font-size:1.25rem;color:var(--text-dark);line-height:1.3}
+.ybl .zeitplan .wie{color:var(--text-mid);font-size:.97rem}
+.ybl .raeume{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.ybl .raum{position:relative;border-radius:12px;overflow:hidden;box-shadow:var(--schatten);background:var(--dark)}
+.ybl .raum img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.ybl .raum span{position:absolute;left:0;right:0;bottom:0;padding:44px 6px 9px;background:linear-gradient(0deg,rgba(30,10,25,.94) 0%,rgba(30,10,25,.8) 40%,rgba(30,10,25,0) 100%);color:var(--weiss);font-family:var(--serif);font-size:.98rem;line-height:1.15;text-align:center}
+.ybl .raum span small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-pale);margin-bottom:4px}
+.ybl .susanne-grid{display:flex;flex-direction:column;gap:30px;align-items:center}
+.ybl .susanne-bild{width:100%;max-width:330px;border-radius:var(--radius);box-shadow:var(--schatten-tief)}
+.ybl .quali{list-style:none;padding:0;margin:14px 0 22px;display:grid;gap:6px}
+.ybl .quali li{padding-left:24px;position:relative;color:var(--text-dark)}
+.ybl .quali li::before{content:"\2726";position:absolute;left:0;color:var(--gold);font-weight:700}
+.ybl .stack-liste{list-style:none;margin-top:32px;display:grid;gap:14px}
+.ybl .stack-liste li{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);padding:22px 24px 22px 56px;position:relative;box-shadow:var(--schatten)}
+.ybl .stack-liste li::before{content:"\2726";position:absolute;left:22px;top:22px;color:var(--gold);font-size:1.2rem}
+.ybl .stack-liste li strong{font-family:var(--serif);font-style:normal;font-weight:400;font-size:1.2rem;color:var(--text-dark);display:block}
+.ybl .stack-liste li em{display:block;font-style:italic;font-family:var(--serif);color:var(--dark);font-size:1.05rem;margin-top:6px}
+.ybl .preis-box{background:var(--dark);color:rgba(255,255,255,.74);border-radius:var(--radius);padding:48px 34px;text-align:center;margin-top:38px;box-shadow:var(--schatten-tief)}
+.ybl .preis-box p{text-align:center!important}
+.ybl .preis-box .label{color:var(--gold)}
+.ybl .preis-zahl{font-family:var(--serif);font-weight:300;font-size:4.2rem;color:var(--weiss);line-height:1;margin:14px 0 4px}
+.ybl .preis-box .preis-info{color:var(--gold-pale);margin-bottom:4px;letter-spacing:.5px}
+.ybl .preis-anker{font-size:.92rem;letter-spacing:.3px;margin:0 0 22px!important}
+.ybl .preis-box .preis-anker{color:rgba(255,255,255,.62)}
+.ybl .preis-box .kontext{font-family:var(--serif);font-style:italic;font-weight:300;color:rgba(255,255,255,.62);font-size:1.05rem;max-width:520px;margin:0 auto 22px}
+.ybl .trust-badge{display:inline-flex;align-items:center;gap:10px;background:var(--weiss);border:1px solid var(--nude);border-radius:100px;padding:10px 22px;box-shadow:var(--schatten);margin-top:6px}
+.ybl .trust-badge .sterne{color:var(--gold);letter-spacing:2px}
+.ybl .trust-badge span{font-size:.92rem;color:var(--text-mid)}
+.ybl .stimmen{display:grid;gap:20px;margin-top:36px}
+.ybl .stimme{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);padding:28px;box-shadow:var(--schatten);text-align:left}
+.ybl .stimme .sterne{color:var(--gold);letter-spacing:2px;margin-bottom:12px}
+.ybl .stimme p{font-family:var(--serif);font-style:italic;font-size:1.14rem;color:var(--text);line-height:1.5;margin-bottom:14px;text-align:left!important}
+.ybl .stimme .name{font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+.ybl .tueren{display:grid;gap:20px;margin-top:36px}
+.ybl .tuer{background:var(--weiss);border:1px solid var(--nude);border-radius:18px;padding:32px 26px;box-shadow:var(--schatten);text-align:center;display:flex;flex-direction:column}
+.ybl .tuer.anker{border:2px solid var(--gold);box-shadow:var(--schatten-tief);position:relative}
+.ybl .tuer .tuer-label{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:8px}
+.ybl .tuer h3{color:var(--dark);margin-bottom:6px}
+.ybl .tuer .tuer-was{color:var(--text-mid);font-size:.95rem;margin-bottom:16px;min-height:0}
+.ybl .tuer ul{list-style:none;text-align:left;margin:0 auto 20px;display:grid;gap:6px;max-width:300px}
+.ybl .tuer li{padding-left:22px;position:relative;font-size:.93rem;color:var(--text)}
+.ybl .tuer li::before{content:"\2726";position:absolute;left:0;color:var(--gold)}
+.ybl .tuer .tuer-preis{font-family:var(--serif);font-weight:300;font-size:2.6rem;color:var(--text-dark);line-height:1;margin-top:auto}
+.ybl .tuer .tuer-preis-info{color:var(--text-mid);font-size:.9rem;margin:6px 0 2px}
+.ybl .tuer .tuer-danach{color:var(--text-light);font-size:.82rem;margin-bottom:18px}
+.ybl .tuer .cta-primaer,.ybl .tuer .cta-leise{width:100%;padding-left:16px;padding-right:16px}
+.ybl .tuer .du-bist-hier{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold-grad);color:var(--dark);font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:100px;white-space:nowrap}
+.ybl .faq-liste{margin-top:34px;display:grid;gap:12px}
+.ybl .faq-item{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);box-shadow:var(--schatten);overflow:hidden}
+.ybl .faq-frage{width:100%;text-align:left;background:none!important;border:none;cursor:pointer;padding:22px 56px 22px 26px;font-family:var(--serif);font-size:1.22rem;font-weight:400;color:var(--text-dark)!important;position:relative;line-height:1.3}
+.ybl .faq-frage::after{content:"+";position:absolute;right:24px;top:50%;transform:translateY(-50%);font-size:1.6rem;color:var(--gold)}
+.ybl .faq-item.offen .faq-frage::after{content:"\2013"}
+.ybl .faq-antwort{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.ybl .faq-antwort-inner{padding:0 26px 24px}
+.ybl .faq-antwort-inner p{margin-bottom:.6rem;color:var(--text-mid)}
+.ybl .faq-antwort-inner p:last-child{margin-bottom:0}
+.ybl .kaufbereich{background:var(--cream);text-align:center}
+.ybl .kaufbereich p{text-align:center!important}
+.ybl .kaufbereich .satz-gross{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.6rem;color:var(--text-dark);margin:18px 0 8px;line-height:1.4}
+.ybl .kauf-karte{background:var(--weiss);border:1px solid var(--nude);border-radius:18px;box-shadow:var(--schatten-tief);padding:42px 32px;margin-top:36px;max-width:640px;margin-left:auto;margin-right:auto}
+.ybl .kauf-karte .preis-zahl{font-family:var(--serif);font-weight:300;font-size:4rem;color:var(--text-dark);line-height:1;margin:12px 0 2px}
+.ybl .kauf-karte .preis-info{color:var(--text-mid);letter-spacing:.5px;margin-bottom:4px}
+.ybl .kauf-karte .preis-anker{color:var(--text-light)}
+.ybl .kauf-recap{list-style:none;text-align:left;max-width:440px;margin:0 auto 26px;display:grid;gap:7px}
+.ybl .kauf-recap li{padding-left:26px;position:relative;font-size:.95rem;color:var(--text-mid)}
+.ybl .kauf-recap li::before{content:"\2726";position:absolute;left:0;color:var(--gold)}
+.ybl .ps-box{max-width:620px;margin:34px auto 0;text-align:left;background:rgba(207,172,94,.08);border:1px solid rgba(207,172,94,.32);border-radius:16px;padding:24px 26px}
+.ybl .ps-box p{text-align:left!important;margin:0 0 .8rem;font-size:.98rem;color:var(--text)}
+.ybl .ps-box p:last-child{margin-bottom:0}
+.ybl .ps-box a{color:var(--dark)!important;font-weight:600;text-decoration:underline!important;text-underline-offset:3px}
+.ybl .scroll-hinweis{text-align:center;padding:40px 24px;background:var(--cream);border-top:3px solid var(--gold)}
+.ybl .scroll-hinweis p{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--text-dark);margin:0;text-align:center!important}
+@media(min-width:760px){
+  .ybl section{padding:104px 0}
+  .ybl .phasen{grid-template-columns:repeat(3,1fr)}
+  .ybl .vergleich{grid-template-columns:1fr 1fr}
+  .ybl .stimmen{grid-template-columns:1fr 1fr}
+  .ybl .hero-cta{flex-direction:row}
+  .ybl .susanne-grid{flex-direction:row;align-items:flex-start;gap:44px}
+  .ybl .susanne-bild{flex:0 0 310px}
+  .ybl .raeume{grid-template-columns:repeat(4,1fr);gap:16px}
+  .ybl .raum span{font-size:1.1rem;padding:28px 10px 12px}
+  .ybl .zeitplan li{grid-template-columns:200px 1fr;column-gap:22px;align-items:start}
+  .ybl .zeitplan .wann{padding-top:6px}
+  .ybl .zeitplan .wie{grid-column:2}
+}
+@media(min-width:980px){
+  .ybl .hero-grid{flex-direction:row;align-items:center;gap:56px}
+  .ybl .hero-text{flex:1 1 56%}
+  .ybl .hero-karte-wrap{flex:1 1 44%}
+  .ybl .tueren{grid-template-columns:repeat(3,1fr);align-items:stretch}
+}
+</style>
+<style>
+.ybl .balken{background:var(--gold-grad);color:var(--dark);text-align:center;font-size:.8rem;font-weight:600;letter-spacing:.4px;padding:9px 16px;line-height:1.45}
+.ybl .knopf-zeile{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:34px}
+.ybl .knopf-zeile .mikro-trust{margin:0;text-align:center!important}
+.ybl .neu-marke{display:inline-block;background:var(--gold-grad);color:var(--dark);font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:4px 11px;border-radius:100px;margin:0 0 10px;line-height:1.5}
+.ybl .zeitplan .wann .neu-marke{margin:0 0 0 8px;vertical-align:middle;font-size:9px;padding:2px 8px;letter-spacing:1.5px}
+.ybl .neu-grid{display:grid;gap:22px;margin-top:38px}
+.ybl .neu-karte{background:var(--weiss);border:1px solid var(--nude);border-radius:18px;box-shadow:var(--schatten);padding:28px 24px;text-align:left}
+.ybl .neu-karte img{width:170px;margin:0 auto 20px;border-radius:16px;border:1px solid rgba(207,172,94,.6);box-shadow:0 12px 26px rgba(30,10,40,.3)}
+.ybl .neu-karte h3{margin-bottom:10px;color:var(--dark)}
+.ybl .neu-karte p{font-size:.98rem;margin-bottom:.7rem;text-align:left!important}
+.ybl .neu-karte em{display:block;font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--dark);line-height:1.45}
+.ybl .neu-karte .wege-zwei{display:grid;gap:10px;margin:14px 0 16px}
+.ybl .neu-karte .wege-zwei div{background:rgba(207,172,94,.1);border:1px solid rgba(207,172,94,.4);border-radius:12px;padding:12px 14px}
+.ybl .neu-karte .wege-zwei strong{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.25rem;color:var(--dark);line-height:1.3}
+.ybl .neu-karte .wege-zwei span{display:block;font-size:.92rem;color:var(--text-mid);line-height:1.5}
+.ybl .heft-zeile{display:grid;gap:22px;align-items:center;margin-top:26px;background:rgba(207,172,94,.08);border:1px solid rgba(207,172,94,.32);border-radius:18px;padding:26px 24px;text-align:left}
+.ybl .heft-zeile img{width:100%;max-width:300px;margin:0 auto}
+.ybl .heft-zeile p{text-align:left!important;margin-bottom:.6rem}
+.ybl .wert{list-style:none;margin-top:34px;background:var(--weiss);border:1px solid var(--nude);border-radius:18px;box-shadow:var(--schatten);overflow:hidden;text-align:left}
+.ybl .wert li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 22px;border-bottom:1px solid var(--nude);align-items:baseline}
+.ybl .wert li strong{font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--text-dark);line-height:1.3}
+.ybl .wert li .was{grid-column:1;color:var(--text-mid);font-size:.92rem;line-height:1.5}
+.ybl .wert li .euro{grid-row:1;grid-column:2;font-family:var(--serif);font-size:1.22rem;color:var(--dark);white-space:nowrap}
+.ybl .wert li .neu-marke{margin:0 0 0 8px;vertical-align:middle;font-size:9px;padding:2px 8px}
+.ybl .wert li.dabei .euro{font-family:var(--sans);font-size:.7rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.ybl .wert li.summe{background:rgba(207,172,94,.12);border-bottom:none}
+.ybl .wert li.summe strong,.ybl .wert li.summe .euro{font-size:1.4rem}
+.ybl .fussnote{font-size:.84rem;color:var(--text-light);margin-top:14px;text-align:center!important;line-height:1.6}
+.ybl .preis-box .einzeln{font-family:var(--serif);font-size:1.25rem;color:rgba(255,255,255,.72);margin:6px 0 0}
+.ybl .einwaende{display:grid;gap:16px;margin-top:34px}
+.ybl .einwand{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);box-shadow:var(--schatten);padding:24px 26px;text-align:left}
+.ybl .einwand h3{font-style:italic;margin-bottom:10px;color:var(--dark)}
+.ybl .einwand p{margin:0;color:var(--text);text-align:left!important}
+.ybl .schritte{display:grid;gap:16px;margin-top:34px;counter-reset:schritt}
+.ybl .schritt{background:var(--weiss);border:1px solid var(--nude);border-radius:var(--radius);box-shadow:var(--schatten);padding:26px 22px;text-align:center;counter-increment:schritt}
+.ybl .schritt::before{content:counter(schritt);display:block;font-family:var(--serif);font-size:2.2rem;color:var(--gold);line-height:1;margin-bottom:8px}
+.ybl .schritt h3{color:var(--dark);margin-bottom:8px}
+.ybl .schritt p{margin:0;color:var(--text-mid);font-size:.95rem;text-align:center!important}
+.ybl .braucht{list-style:none;display:grid;gap:8px;margin-top:20px;text-align:left}
+.ybl .braucht li{padding-left:28px;position:relative}
+.ybl .braucht li::before{content:"\2726";position:absolute;left:0;color:var(--gold)}
+.ybl .hero .sterne-zeile{margin-top:18px;font-size:.9rem;color:rgba(255,255,255,.8)}
+.ybl .hero .sterne-zeile b{color:var(--gold);letter-spacing:2px;font-weight:400;margin-right:6px}
+@media(min-width:600px){
+  .ybl .neu-karte{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:start}
+  .ybl .neu-karte img{width:160px;margin:0}
+  .ybl .heft-zeile{grid-template-columns:230px 1fr}
+}
+@media(min-width:760px){
+  .ybl .einwaende{grid-template-columns:1fr 1fr}
+  .ybl .schritte{grid-template-columns:1fr 1fr}
+}
+@media(min-width:980px){
+  .ybl .neu-grid{grid-template-columns:1fr 1fr}
+  .ybl .neu-karte.breit{grid-column:1/-1;grid-template-columns:200px 1fr;gap:34px;padding:34px 34px}
+  .ybl .neu-karte.breit img{width:200px}
+  .ybl .neu-karte.breit .wege-zwei{grid-template-columns:1fr 1fr}
+  .ybl .schritte{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+<div class="ybl">
+
+<div class="balken">Start zur Wintersonnwende am 21. Dezember</div>
+<div class="kopf"><div class="wrap">
+  <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="logo-link" aria-label="Your Balance"><img src="https://your-balance.at/assets/images/logo-neu-quer-dunkel.webp" alt="Your Balance · Susanne Wachter"></a>
+  <a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ins Winterhaus</a>
+</div></div>
+
+<!-- ===== 1 · HERO: Ergebnis vor Produktname, Einwand in der Unterzeile, Beweis sichtbar, kein Preis ===== -->
+<section class="hero" id="start"><div class="wrap"><div class="hero-grid">
+  <div class="hero-text">
+    <span class="label">Das Winterhaus · Rauhnächte 2026/27 · online mit Susanne Wachter</span>
+    <h1>Zwölf Nächte, zehn Minuten am Abend. <em>Und am 6. Januar hältst du dein Jahr in der Hand.</em></h1>
+    <p class="claim">Die Rauhnächte, durch die dich jemand begleitet.</p>
+    <p style="color:rgba(249,245,238,.86)">Du musst dafür nichts durchhalten und nichts vorbereiten. Jeden Abend um 19 Uhr öffnet sich eine Tür in deinem Winterhaus. Dahinter warten meine Stimme, eine Frage und drei Zeilen von dir. Davor sprechen wir beide miteinander, in deinem persönlichen Reading.</p>
+    <div class="hero-cta"><a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ja, ich betrete das Winterhaus ↓</a></div>
+    <p class="mikro-trust">auch in zwei Raten</p>
+    <div class="proof-strip">
+      <span><span class="haken">✦</span> Dein persönliches Akasha-Reading, bevor die Nächte beginnen</span>
+      <span><span class="haken">✦</span> Drei Live-Abende mit mir: Sonnwende, Trance-Reise, Abschluss</span>
+      <span><span class="haken">✦</span> Neu: zwei Wege durch dein Haus, der Weg der Liebe und der Weg der Ruhe</span>
+      <span><span class="haken">✦</span> Neu: das Los der Nacht, dein Traumbuch, die Dreikönigstür und mein Seminar zum Jahreswechsel</span>
+    </div>
+    <p class="sterne-zeile"><b>★★★★★</b>4,7 von 5 · 57 Bewertungen auf Trustpilot</p>
+  </div>
+  <div class="hero-karte-wrap" id="blick">
+    <div class="video-wrap"><video controls playsinline preload="metadata" poster="https://your-balance.at/assets/images/winterhaus/blick-ins-haus-poster.jpg"><source src="https://your-balance.at/assets/video/winterhaus-blick-ins-haus.mp4" type="video/mp4">Dein Browser kann das Video nicht abspielen.</video></div>
+    <p class="video-fuss">Eine Minute mit Ton: Das alles wartet in deinem Winterhaus</p>
+  </div>
+</div></div></section>
+
+<!-- ===== 2 · PROBLEM: sachlich, im Kopf, im Gefühl ===== -->
+<section class="bg-cream-dark"><div class="schmal">
+  <div class="zentriert"><span class="label">Kennst du das?</span>
+  <h2>Jedes Jahr nimmst du dir die Rauhnächte vor. Und am 6. Januar ist wenig geblieben.</h2></div>
+  <p style="margin-top:22px">Du kaufst ein Heft, trittst einer Gruppe bei und schreibst am 24. Dezember deine dreizehn Zettel. Zwei Nächte gehst du mit. Dann kommt der Besuch, die Müdigkeit, Silvester.</p>
+  <p>Die Nachrichten in der Gruppe stapeln sich ungelesen. Das Heft liegt irgendwo. Und du gehst ins neue Jahr, wie du aus dem alten gekommen bist: müde und ohne ein Bild von dem, was du dir wünschst.</p>
+  <p>Das nagt. Du hattest dir diese Tage als deine Zeit vorgenommen. Am Dreikönigstag sitzt du da und denkst: schon wieder vorbei.</p>
+  <div class="highlight-box"><p><strong>Wichtig:</strong> Das liegt nicht an dir. Die Rauhnächte fallen in die vollste und dunkelste Zeit des Jahres. Zwölf Texte zum Selberlesen tragen niemanden durch diese Tage.</p></div>
+  <p class="kern-satz">Die zwölf Nächte kommen so oder so. Die Frage ist, ob du sie verschläfst oder ob am 6. Januar etwas bleibt.</p>
+</div></section>
+
+<!-- ===== 3 · ERGEBNIS: fünf Bilder vom 6. Januar ===== -->
+<section class="bg-cream"><div class="schmal">
+  <div class="zentriert"><span class="label">Stell dir vor</span><h2>So sieht dein 6. Januar aus, wenn du im Winterhaus warst</h2></div>
+  <ul class="outcome-liste">
+    <li>Du hattest zwölf Abende lang zehn Minuten, die nur dir gehört haben. Auch am vollen Weihnachtstag.</li>
+    <li>Du bist durch dein Jahr gegangen, Monat für Monat. Zu jedem Monat steht ein Satz in deinen eigenen Worten.</li>
+    <li>Deine dreizehn Wünsche sind geschrieben. Zwölf hast du dem Feuer übergeben, einer bleibt bei dir.</li>
+    <li>Deine Liste für das neue Jahr steht. Du weißt, was du in der Silvesternacht mit ihr gemacht hast.</li>
+    <li>Dein Jahresbuch liegt vor dir. Und dein Haus öffnet dir in jedem Monat 2027 noch einmal die Tür dieses Monats.</li>
+  </ul>
+  <p class="kern-satz">Du gehst mit einem Bild von deinem Jahr hinein. Und mit dem Gefühl, dass du diese Tage wirklich gehabt hast.</p>
+  <div class="knopf-zeile" style="margin-top:34px"><a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ja, ich betrete das Winterhaus ↓</a><p class="mikro-trust">auch in zwei Raten</p></div>
+</div></section>
+
+<!-- ===== 4 · LÖSUNG MIT MECHANISMUS: warum es diesmal bleibt ===== -->
+<section class="bg-cream-dark"><div class="wrap" style="max-width:1040px">
+  <div class="zentriert"><span class="label">Warum es diesmal bleibt</span><h2>Das Winterhaus ist so gebaut, dass du nichts durchhalten musst</h2></div>
+  <div class="phasen">
+    <div class="phase"><span class="phase-label">Erstens</span><h3>Es kommt zu dir</h3><ul><li>Um 19 Uhr kommt eine Mail: Die Tür ist offen.</li><li>Ein Tipp, und du stehst im Raum dieser Nacht.</li><li>Du brauchst kein Passwort und keine App.</li></ul></div>
+    <div class="phase"><span class="phase-label">Zweitens</span><h3>Es ist klein</h3><ul><li>Zehn Minuten in meiner Stimme.</li><li>Eine Frage, drei Zeilen von dir.</li><li>Das geht im Sessel, im Bett und unterwegs bei der Familie.</li></ul></div>
+    <div class="phase"><span class="phase-label">Drittens</span><h3>Du bist begleitet</h3><ul><li>Vor den Nächten sprechen wir beide im Reading.</li><li>Dreimal treffen wir uns live.</li><li>In jedem Raum bin ich mit meiner Stimme bei dir.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- ===== 5 · HINEINHÖREN (Probenacht, live seit 10.11.2026) ===== -->
+<section class="bg-cream" id="probenacht"><div class="schmal zentriert">
+  <span class="label">Erst einmal hineinhören?</span><h2>Drei Minuten aus dem dritten Raum</h2>
+  <p class="lead" style="max-width:620px;margin:16px auto 22px">So klingt ein Abend im Winterhaus. Du hörst den Anfang der dritten Nacht: Das Fenster, der Raum für den März.</p>
+  <div style="max-width:620px;margin:0 auto;background:var(--weiss);border:1px solid var(--nude);border-radius:16px;padding:8px;box-shadow:var(--schatten)">
+    <iframe src="https://bruecke.your-balance.at/hoeren/?m=wh-probenacht-89f009" width="100%" height="180" style="border:0;overflow:hidden;display:block;border-radius:10px" scrolling="no" allow="autoplay" title="Die Probenacht: Das Fenster"></iframe>
+  </div>
+  <p style="margin-top:14px;font-size:.95rem;color:var(--text-mid)">Die Frage dieser Nacht: Was darf im März wieder hell werden?</p>
+  <div class="knopf-zeile" style="margin-top:26px"><a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ja, ich betrete das Winterhaus ↓</a><p class="mikro-trust">auch in zwei Raten</p></div>
+</div></section>
+
+<!-- ===== 6 · EIN ABEND IM HAUS (mit Los und Traumbuch) ===== -->
+<section class="bg-cream-dark"><div class="schmal">
+  <div class="zentriert"><span class="label">Ein Abend im Haus</span><h2>Zehn Minuten, und der Abend gehört dir</h2></div>
+  <ul class="zeitplan"><li><span class="wann">19:00 Uhr</span><span class="was">Die Mail kommt von selbst</span><span class="wie">Darin steht nur: Die Tür ist offen. Ein Tipp auf deinen persönlichen Link genügt.</span></li><li><span class="wann">Du trittst ein</span><span class="was">Das Haus im Schnee, ein Fenster leuchtet</span><span class="wie">Jeder Abend hat seinen Raum und seinen Monat. Du musst nichts suchen und nichts vorbereiten.</span></li><li><span class="wann">Zehn Minuten</span><span class="was">Meine Stimme führt dich durch den Raum</span><span class="wie">Im Sessel oder im Bett, mit geschlossenen Augen, wenn du magst.</span></li><li><span class="wann">Die Frage</span><span class="was">Eine Frage, drei Zeilen von dir</span><span class="wie">Deine Zeilen bleiben bei dir. Aus ihnen entsteht dein Jahresbuch.</span></li><li><span class="wann">Das Los<span class="neu-marke">Neu</span></span><span class="was">Du drehst das Los der Nacht um</span><span class="wie">Ein Satz für diesen Monat, zum Mitnehmen. Er bleibt im Raum liegen und kommt in dein Jahresbuch.</span></li><li><span class="wann">Wenn du magst<span class="neu-marke">Neu</span></span><span class="was">Du gehst deinen Weg: Liebe oder Ruhe</span><span class="wie">Eine zweite Frage und eine Meditation von mir. Du gehst einen Weg, beide oder keinen.</span></li><li><span class="wann">Danach</span><span class="was">Wer mag, räuchert</span><span class="wie">Ein Wunschzettel geht ins Feuer. Dann klappst du das Handy zu.</span></li><li><span class="wann">Am Morgen, 6 Uhr<span class="neu-marke">Neu</span></span><span class="was">Dein Traumbuch öffnet sich</span><span class="wie">„Was hast du geträumt?“ Ein Bild, ein Wort, ein Gefühl reicht.</span></li></ul>
+  <p style="margin-top:18px;text-align:center!important;color:var(--text-mid)">Ein verpasster Abend bleibt offen. Du gehst am nächsten Tag hinein.</p>
+</div></section>
+
+<!-- ===== 7 · NEU IN DIESEM WINTER (Produkt, Vorteil, Verbindungssatz, Nutzen) ===== -->
+<section class="bg-cream"><div class="wrap" style="max-width:1080px">
+  <div class="zentriert"><span class="label">Neu in diesem Winter</span><h2>Fünf Dinge, die jetzt dazukommen</h2>
+  <p class="lead" style="max-width:640px;margin:14px auto 0">So sieht es in deinem Haus aus. Die Bilder stammen aus dem Winterhaus selbst.</p></div>
+  <div class="neu-grid">
+    <div class="neu-karte breit"><img src="https://your-balance.at/assets/images/winterhaus/kasse-neu-wege.webp" alt="Die Karte „Dein Weg durch diese Nacht“ mit den zwei Wegen Liebe und Ruhe" loading="lazy" width="600" height="1080">
+      <div><span class="neu-marke">Neu</span><h3>Zwei Wege durch das Haus</h3>
+        <p>In jedem Raum liegt eine Karte mit zwei Wegen. Auf jedem wartet in jeder Nacht eine eigene Frage und eine Meditation von mir. Zusammen sind es 24 Meditationen, mehr als drei Stunden.</p>
+        <div class="wege-zwei">
+          <div><strong>Der Weg der Liebe</strong><span>Bei dir bleiben, wenn du liebst. Für dich, wenn ein anderer Mensch gerade viel Raum in dir einnimmt.</span></div>
+          <div><strong>Der Weg der Ruhe</strong><span>Kraft sammeln, wenn alles zu viel ist. Für dich, wenn du lange nur noch funktioniert hast.</span></div>
+        </div>
+        <p>Du gehst einen Weg, beide oder keinen. Was du dort schreibst, kommt in dein Jahresbuch.</p>
+        <em>Das heißt für dich: Dein Haus geht auf das ein, was dich in diesem Winter bewegt.</em></div></div>
+    <div class="neu-karte"><img src="https://your-balance.at/assets/images/winterhaus/kasse-neu-los.webp" alt="Das Los der Nacht im Raum des Februar" loading="lazy" width="600" height="1080"><div><span class="neu-marke">Neu</span><h3>Das Los der Nacht</h3><p>In jedem Raum liegt ein verdecktes Los. Ein Tipp, und es dreht sich um. Zwölf Nächte, zwölf Lose, keines kommt zweimal.</p><em>Das heißt für dich: Zu jedem Monat nimmst du einen Satz mit. Alle zwölf stehen am Ende in deinem Jahresbuch.</em></div></div>
+    <div class="neu-karte"><img src="https://your-balance.at/assets/images/winterhaus/kasse-neu-traumbuch.webp" alt="Dein Traumbuch mit der Frage: Was hast du geträumt?" loading="lazy" width="600" height="1080"><div><span class="neu-marke">Neu</span><h3>Dein Traumbuch</h3><p>Die Träume der Rauhnächte gelten seit jeher als besondere. Am Morgen nach jeder Nacht öffnet sich um 6 Uhr eine Seite für deinen Traum.</p><em>Das heißt für dich: Kein Traum dieser zwölf Nächte geht verloren. Und nur du liest, was dort steht.</em></div></div>
+    <div class="neu-karte"><img src="https://your-balance.at/assets/images/winterhaus/kasse-neu-dreikoenig.webp" alt="Die Dreikönigstür am Morgen des 6. Januar" loading="lazy" width="600" height="1080"><div><span class="neu-marke">Neu</span><h3>Die Dreikönigstür</h3><p>Am 6. Januar um 7 Uhr öffnet sich die einzige Tür, die bei Tag aufgeht. Ein letzter Gang durch dein Haus, eine Frage, und als letzte Gabe der Schlüssel.</p><em>Das heißt für dich: Die Rauhnächte hören nicht einfach auf. Du gehst bewusst hinaus in dein Jahr.</em></div></div>
+    <div class="neu-karte"><img src="https://your-balance.at/assets/images/winterhaus/kasse-neu-seminar.webp" alt="Das Seminar „Manifestiere dein neues Jahr“ mit Sprungmarken" loading="lazy" width="600" height="1080"><div><span class="neu-marke">Neu</span><h3>Seminar „Manifestiere dein neues Jahr“</h3><p>Mein Seminar zum Jahreswechsel, 76 Minuten als Video in deinem Haus, ab 27. Dezember. Dankbarkeit, deine Liste, geführte Meditationen und das Ritual mit den zwei Listen.</p><em>Das heißt für dich: Bis Silvester steht deine Liste für das neue Jahr. Und du weißt, was du in der Silvesternacht mit ihr tust.</em></div></div>
+  </div>
+  <div class="heft-zeile">
+    <img src="https://your-balance.at/assets/images/winterhaus/kasse-neu-arbeitsheft.webp" alt="Das Arbeitsheft zum Seminar, 17 Seiten" loading="lazy" width="640" height="741">
+    <div><span class="neu-marke">Neu</span><h3 style="color:var(--dark);margin-bottom:10px">Dein Arbeitsheft zum Seminar</h3>
+      <p>17 Seiten, passend zum Video. Du druckst es aus oder schreibst am Bildschirm direkt in die Felder.</p>
+      <p style="margin:0">Mit Platz für deine Dankbarkeit, deine Liste, dein Bild in fünf Jahren und das Ritual zur Silvesternacht.</p></div>
+  </div>
+  <div class="knopf-zeile" style="margin-top:34px"><a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ja, ich betrete das Winterhaus ↓</a><p class="mikro-trust">auch in zwei Raten</p></div>
+</div></section>
+
+<!-- ===== 8 · ABLAUF: vom Reading bis zur Dreikönigstür ===== -->
+<section class="bg-cream-dark"><div class="schmal">
+  <div class="zentriert"><span class="label">So läuft das Winterhaus ab</span><h2>Vom Reading bis zur Dreikönigstür</h2></div>
+  <ul class="zeitplan"><li><span class="wann">1. bis 20. Dezember</span><span class="was">Dein Akasha-Reading mit mir</span><span class="wie">30 Minuten online. Du wählst deinen Termin gleich nach der Anmeldung.</span></li><li><span class="wann">Montag, 21. Dezember, 19:00</span><span class="was">Eröffnung zur Sonnwende, live</span><span class="wie">Wir lassen das alte Jahr los. Danach schreibst du deine 13 Wünsche ins Haus.</span></li><li><span class="wann">24. Dezember bis 4. Januar</span><span class="was">Jede Nacht um 19 Uhr öffnet sich eine Tür</span><span class="wie">Zehn Minuten in meiner Stimme, eine Frage, das Los der Nacht. Wer mag, geht weiter auf dem Weg der Liebe oder der Ruhe. Am Morgen danach wartet dein Traumbuch.</span></li><li><span class="wann">Ab Sonntag, 27. Dezember<span class="neu-marke">Neu</span></span><span class="was">Mein Seminar „Manifestiere dein neues Jahr“</span><span class="wie">76 Minuten Video und dein Arbeitsheft. Rechtzeitig für deine Liste zur Silvesternacht.</span></li><li><span class="wann">Mittwoch, 30. Dezember, 19:00</span><span class="was">Die Trance-Reise durch deine zwölf Monate, live</span><span class="wie">Danach öffnet sich die Jahrestür: zwölf Sätze für das neue Jahr.</span></li><li><span class="wann">Dienstag, 5. Januar, 19:00</span><span class="was">Der Abschluss, live</span><span class="wie">Dein Jahresbuch liegt bereit, und der übrig gebliebene Wunsch wird gelesen.</span></li><li><span class="wann">Mittwoch, 6. Januar, 7:00<span class="neu-marke">Neu</span></span><span class="was">Die Dreikönigstür</span><span class="wie">Die einzige Tür, die sich bei Tag öffnet. Du nimmst den Schlüssel mit.</span></li><li><span class="wann">Das ganze Jahr 2027</span><span class="was">Dein Haus bleibt bis 31. Dezember 2027 offen</span><span class="wie">In jedem Monat öffnet sich die Tür dieses Monats noch einmal, im Juli der Raum des Juli.</span></li></ul>
+</div></section>
+
+<!-- ===== 9 · DIE ZWÖLF RÄUME ===== -->
+<section class="bg-cream"><div class="wrap" style="max-width:1040px">
+  <div class="zentriert"><span class="label">Die zwölf Räume</span><h2>Ein Raum je Monat, hinter jeder Tür ein anderer</h2>
+  <p class="lead" style="max-width:700px;margin:16px auto 0">Nach alter Überlieferung zeigt jede Nacht einen Monat des kommenden Jahres. Im Winterhaus nehmen wir das wörtlich: der Keller im Januar für das, was du hinter dir lässt. Die Küche im Februar für das, was nährt. Das Fenster im März für das Licht, das zurückkommt.</p></div>
+  <div class="raeume"><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-januar-420.webp" alt="Der Keller, der Raum für den Januar" loading="lazy" width="420" height="560"><span><small>Januar</small>Der Keller</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-februar-420.webp" alt="Die Küche, der Raum für den Februar" loading="lazy" width="420" height="560"><span><small>Februar</small>Die Küche</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-maerz-420.webp" alt="Das Fenster, der Raum für den März" loading="lazy" width="420" height="560"><span><small>März</small>Das Fenster</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-april-420.webp" alt="Der Garten, der Raum für den April" loading="lazy" width="420" height="560"><span><small>April</small>Der Garten</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-mai-420.webp" alt="Die Stube, der Raum für den Mai" loading="lazy" width="420" height="560"><span><small>Mai</small>Die Stube</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-juni-420.webp" alt="Die Werkstatt, der Raum für den Juni" loading="lazy" width="420" height="560"><span><small>Juni</small>Die Werkstatt</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-juli-420.webp" alt="Die Veranda, der Raum für den Juli" loading="lazy" width="420" height="560"><span><small>Juli</small>Die Veranda</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-august-420.webp" alt="Die Speisekammer, der Raum für den August" loading="lazy" width="420" height="560"><span><small>August</small>Die Speisekammer</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-september-420.webp" alt="Die Treppe, der Raum für den September" loading="lazy" width="420" height="560"><span><small>September</small>Die Treppe</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-oktober-420.webp" alt="Der Dachboden, der Raum für den Oktober" loading="lazy" width="420" height="560"><span><small>Oktober</small>Der Dachboden</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-november-420.webp" alt="Die Kammer, der Raum für den November" loading="lazy" width="420" height="560"><span><small>November</small>Die Kammer</span></div><div class="raum"><img src="https://your-balance.at/assets/images/winterhaus/raum-dezember-420.webp" alt="Das Kaminzimmer, der Raum für den Dezember" loading="lazy" width="420" height="560"><span><small>Dezember</small>Das Kaminzimmer</span></div></div>
+  <div class="knopf-zeile" style="margin-top:34px"><a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ja, ich betrete das Winterhaus ↓</a><p class="mikro-trust">auch in zwei Raten</p></div>
+</div></section>
+
+<!-- ===== 10 · STIMMEN ===== -->
+<section class="bg-cream-dark"><div class="wrap" style="max-width:1040px">
+  <div class="zentriert"><span class="label">Was Menschen über die Arbeit mit mir sagen</span><h2>Echte Stimmen</h2>
+  <p class="lead" style="max-width:620px;margin:14px auto 0">Aus meinen Sitzungen, Readings und Kursen, wörtlich von Trustpilot.</p></div>
+  <div class="stimmen"><div class="stimme"><div class="sterne">★★★★★</div><p>„Ich habe klare Antworten bekommen, die für mich absolut stimmig waren.“</p><div class="name">Sibylle G. · Trustpilot</div></div><div class="stimme"><div class="sterne">★★★★★</div><p>„Sie stößt in dir einen Prozess an, überfordert aber nicht und gibt dir Zeit, dein Tempo zu gehen.“</p><div class="name">Christian · Trustpilot</div></div><div class="stimme"><div class="sterne">★★★★★</div><p>„Susanne macht die Kurse immer sehr unterhaltsam und authentisch […] viel Wissen, das sie weitergibt.“</p><div class="name">Rebecca N. · Trustpilot</div></div><div class="stimme"><div class="sterne">★★★★★</div><p>„Die letzte Sitzung war außergewöhnlich, sehr intensiv, brachte Klarheit, und es durfte etwas gehen, was nicht mehr zu mir gehört.“</p><div class="name">Karin M. · Trustpilot</div></div></div>
+  <div class="zentriert" style="margin-top:28px"><a href="https://de.trustpilot.com/review/your-balance.at" target="_blank" rel="noopener" class="trust-badge"><span class="sterne">★★★★★</span><span>4,7 von 5 · 57 Bewertungen auf Trustpilot</span></a></div>
+</div></section>
+
+<!-- ===== 11 · MIT UND OHNE ===== -->
+<section class="bg-cream"><div class="wrap" style="max-width:1040px">
+  <div class="zentriert"><span class="label">Der Unterschied</span><h2>Rauhnächte allein oder Rauhnächte im Winterhaus</h2></div>
+  <div class="vergleich">
+    <div class="vergleich-spalte ist-nicht"><h3>Allein</h3><ul>
+      <li>Zwölf Texte, die du dir selbst holen musst</li>
+      <li>Ab der dritten Nacht holt dich der Alltag ein</li>
+      <li>Eine Gruppe, in der sich die Nachrichten stapeln</li>
+      <li>Wünsche, die am 2. Januar vergessen sind</li>
+      <li>Am 6. Januar bleibt ein halb gefülltes Heft</li></ul></div>
+    <div class="vergleich-spalte ist"><h3>Im Winterhaus</h3><ul>
+      <li>Um 19 Uhr kommt die Tür zu dir</li>
+      <li>Zehn Minuten, die auch an vollen Tagen gehen</li>
+      <li>Still und ohne Gruppe, dreimal live mit mir</li>
+      <li>Deine Wünsche, deine Liste und ein Los für jeden Monat</li>
+      <li>Am 6. Januar liegt dein Jahresbuch da, und dein Haus bleibt offen</li></ul></div>
+  </div>
+</div></section>
+
+<!-- ===== 12 · FÜR WEN, FÜR WEN NICHT, WAS ES NICHT BRAUCHT ===== -->
+<section class="bg-cream-dark"><div class="wrap" style="max-width:1040px">
+  <div class="zentriert"><span class="label">Passt das zu dir?</span><h2>Für wen ich das Winterhaus gebaut habe</h2></div>
+  <div class="vergleich">
+    <div class="vergleich-spalte ist"><h3>Genau richtig für dich, wenn …</h3><ul>
+      <li>du die Rauhnächte kennst und dieses Jahr mehr willst als Zettel und Texte</li>
+      <li>du zwischen den Jahren etwas für dich haben möchtest, das leise ist</li>
+      <li>du mit einem klaren Bild von deinen Wünschen ins neue Jahr gehen willst</li>
+      <li>dich die Liebe gerade sehr beschäftigt oder dir alles zu viel ist. Für beides gibt es im Haus einen eigenen Weg.</li></ul></div>
+    <div class="vergleich-spalte ist-nicht"><h3>Es passt weniger, wenn …</h3><ul>
+      <li>du eine Gruppe zum Austauschen suchst. Im Winterhaus ist es still, mit Absicht.</li>
+      <li>du dir für zwölf Abende keine zehn Minuten nehmen möchtest. Mehr braucht es nicht, aber diese zehn Minuten sind deine.</li>
+      <li>du eine medizinische Behandlung suchst oder gerade in einer akuten Krise steckst</li></ul></div>
+  </div>
+  <div class="highlight-box" style="max-width:760px;margin:30px auto 0"><p><strong>Was du dafür nicht brauchst:</strong></p>
+    <ul class="braucht"><li>Vorwissen über die Rauhnächte</li><li>Räucherwerk oder anderes Zubehör</li><li>eine App oder ein Passwort</li><li>freie Abende. Zehn Minuten reichen.</li></ul></div>
+</div></section>
+
+<!-- ===== 13 · EINWÄNDE ===== -->
+<section class="bg-cream"><div class="wrap" style="max-width:1040px">
+  <div class="zentriert"><span class="label">Was dich vielleicht noch zögern lässt</span><h2>Vier Gedanken, die ich oft höre</h2></div>
+  <div class="einwaende"><div class="einwand"><h3>„Über die Feiertage habe ich keine Zeit.“</h3><p>Genau deshalb dauert jeder Abend nur zehn Minuten. Eine verpasste Tür bleibt offen, du gehst am nächsten Tag hinein. Die Live-Abende liegen als Aufzeichnung in deinem Haus.</p></div><div class="einwand"><h3>„Ich fange so etwas an und höre nach drei Tagen auf.“</h3><p>Dann hilft dir kein weiterer Text. Dann hilft etwas, das von selbst zu dir kommt. Die Mail um 19 Uhr erinnert dich. Im Reading und an drei Abenden bin ich selbst da.</p></div><div class="einwand"><h3>„290&nbsp;€ sind viel für zwölf Nächte.“</h3><p>Es sind mehr als zwölf Nächte. Allein dein Reading und die drei Live-Abende kosten einzeln 319&nbsp;€. Dazu kommt ein Haus, das dich bis Ende 2027 begleitet. Und du kannst in zwei Raten zahlen.</p></div><div class="einwand"><h3>„Ich habe schon Rauhnächte-Kurse gemacht, und es blieb wenig.“</h3><p>Dann schaust du diesmal zu Recht genauer hin. Hör dir die drei Minuten aus der dritten Nacht an, bevor du dich entscheidest. Und schreib mir, wenn du unsicher bist. Ich sage dir ehrlich, was ich sehe.</p></div></div>
+</div></section>
+
+<!-- ===== 14 · ÜBER MICH ===== -->
+<section class="bg-cream-dark"><div class="wrap" style="max-width:1040px">
+  <div class="susanne-grid">
+    <img class="susanne-bild" src="https://your-balance.at/assets/images/susanne-portrait-blazer.webp" alt="Susanne Wachter" loading="lazy">
+    <div class="susanne-text">
+      <span class="label">Wer dich begleitet</span>
+      <h2>Warum ich das Winterhaus gebaut habe</h2>
+      <p style="margin-top:16px">Ich bin Susanne Wachter. Die Rauhnächte begleite ich seit 2022, jedes Jahr. Und jedes Jahr habe ich dasselbe gesehen: Die ersten Nächte gehen alle mit, dann wird es still.</p>
+      <p>Das liegt an der Zeit, nicht an den Menschen. Zwischen den Jahren ist es am schwersten, allein dranzubleiben.</p>
+      <p>Deshalb habe ich das Winterhaus gebaut: einen Ort, der sich jede Nacht von selbst öffnet, mit meiner Stimme darin und deinem Jahr aus dem Reading. Zum Jahreswechsel schreibe ich selbst jedes Jahr meine Liste. Wie ich das mache, zeige ich dir im Seminar.</p>
+      <ul class="quali">
+        <li>Dipl. Energetikerin</li>
+        <li>ThetaHealing® Practitioner</li>
+        <li>Akasha-Readings, online und in der Praxis in Nüziders, Vorarlberg</li>
+      </ul>
+      <p style="font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--text-dark)">Susanne Wachter · Your Balance</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- ===== 15 · WERTAUFSTELLUNG UND PREIS (der Preis steht erst hier) ===== -->
+<section class="bg-cream" id="angebot"><div class="schmal">
+  <div class="zentriert"><span class="label">Das steckt im Winterhaus</span><h2>Alles, was du bekommst, und was es einzeln kostet</h2></div>
+  <ul class="wert"><li><strong>Dein Akasha-Reading</strong><span class="euro">70&nbsp;€</span><span class="was">30 Minuten mit mir, zwischen 1. und 20. Dezember</span></li><li><strong>Drei Live-Abende</strong><span class="euro">249&nbsp;€</span><span class="was">21.12., 30.12. und 5.1., je 60 Minuten, mit Aufzeichnung</span></li><li><strong>Zwölf Nächte im Haus</strong><span class="euro">132&nbsp;€</span><span class="was">jede um 19 Uhr: zehn Minuten in meiner Stimme, eine Frage, deine Antwort</span></li><li><strong>Die Räucherkammer und dein Begleitheft</strong><span class="euro">24&nbsp;€</span><span class="was">ein Kraut für jede Nacht, Einkaufsliste, 13 Wünsche, eine Seite je Nacht</span></li><li><strong>Zwei Wege durch das Haus<span class="neu-marke">Neu</span></strong><span class="euro">264&nbsp;€</span><span class="was">Liebe und Ruhe: in jeder Nacht eine eigene Frage und eine Meditation von mir, 24 zusammen</span></li><li><strong>Das Los der Nacht<span class="neu-marke">Neu</span></strong><span class="euro">19&nbsp;€</span><span class="was">zwölf Lose, in jedem Raum eines</span></li><li><strong>Dein Traumbuch<span class="neu-marke">Neu</span></strong><span class="euro">14&nbsp;€</span><span class="was">eine Seite für jeden Morgen, ab 6 Uhr</span></li><li><strong>Die Dreikönigstür<span class="neu-marke">Neu</span></strong><span class="euro">11&nbsp;€</span><span class="was">am 6. Januar um 7 Uhr, mit dem Schlüssel als letzter Gabe</span></li><li><strong>Seminar „Manifestiere dein neues Jahr“<span class="neu-marke">Neu</span></strong><span class="euro">49&nbsp;€</span><span class="was">76 Minuten Video und dein Arbeitsheft mit 17 Seiten</span></li><li class="dabei"><strong>Dein Jahresbuch</strong><span class="euro">dabei</span><span class="was">deine zwölf Antworten, deine zwölf Sätze und deine Lose, am 5. Januar</span></li><li class="dabei"><strong>Zwölf Gaben</strong><span class="euro">dabei</span><span class="was">aus jedem Raum nimmst du etwas mit</span></li><li class="dabei"><strong>Bonus: Die stillen Tage</strong><span class="euro">dabei</span><span class="was">dreizehn kurze Momente für den Körper</span></li><li class="dabei"><strong>Die Monatstür</strong><span class="euro">dabei</span><span class="was">dein Haus bleibt bis 31. Dezember 2027 offen</span></li><li class="summe"><strong>Einzeln zusammen</strong><span class="euro">832&nbsp;€</span></li></ul>
+  <p class="fussnote">Die Werte sind meine Einzelpreise für Reading, Live-Abende, Meditationen und Seminar. Wo es ein Stück einzeln nicht gibt, steht ein üblicher Handelspreis.</p>
+  <div class="preis-box">
+    <span class="label">Dein Platz im Winterhaus</span>
+    <p class="einzeln">Einzeln zusammen 832&nbsp;€. Im Winterhaus:</p>
+    <div class="preis-zahl">290&nbsp;€</div>
+    <p class="preis-info">einmalig oder in zwei Raten zu je 145&nbsp;€</p>
+    <p class="kontext" style="margin-top:14px">Dein Haus bleibt bis 31. Dezember 2027 offen. Auf diese Zeit gerechnet sind das weniger als 80 Cent am Tag.</p>
+    <div class="knopf-zeile" style="margin-top:8px"><a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ja, ich betrete das Winterhaus ↓</a></div>
+    <p class="mikro-trust" style="color:var(--gold-pale)">Dein Reading findet vor den Nächten statt, und ich halte jedes selbst.</p>
+  </div>
+  <div class="highlight-box"><p><strong>Meine Zusage:</strong> Die drei Abende gibt es als Aufzeichnung im Haus. Dein Haus bleibt bis zum 31. Dezember 2027 offen. Eine verpasste Nacht holst du nach, wann du willst.</p></div>
+</div></section>
+
+<!-- ===== 16 · NACH DER ANMELDUNG ===== -->
+<section class="bg-cream-dark"><div class="wrap" style="max-width:1080px">
+  <div class="zentriert"><span class="label">So geht es weiter</span><h2>Vier Schritte bis zur ersten Tür</h2></div>
+  <div class="schritte">
+    <div class="schritt"><h3>Du meldest dich an</h3><p>Unten auf dieser Seite, einmalig oder in zwei Raten.</p></div>
+    <div class="schritt"><h3>Du wählst dein Reading</h3><p>Gleich nach der Anmeldung suchst du dir deinen Termin aus, zwischen 1. und 20. Dezember.</p></div>
+    <div class="schritt"><h3>Dein Schlüssel kommt</h3><p>Am 18. Dezember bekommst du deinen persönlichen Link zum Haus per Mail.</p></div>
+    <div class="schritt"><h3>Wir eröffnen</h3><p>Am 21. Dezember um 19 Uhr treffen wir uns live zur Sonnwende.</p></div>
+  </div>
+  <div class="knopf-zeile" style="margin-top:34px"><a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ja, ich betrete das Winterhaus ↓</a><p class="mikro-trust">auch in zwei Raten</p></div>
+</div></section>
+
+<!-- ===== 17 · FRAGEN ===== -->
+<section class="bg-cream"><div class="schmal">
+  <div class="zentriert"><span class="label">Noch Fragen?</span><h2>Häufige Fragen</h2></div>
+  <div class="faq-liste"><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Ich kenne mich mit Rauhnächten nicht aus. Geht das trotzdem?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Ja. Du brauchst kein Vorwissen und kein Zubehör. Das Haus erklärt sich selbst, jede Nacht in zehn Minuten.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Was, wenn ich einen Abend verpasse oder verreist bin?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Die Tür bleibt offen, du gehst am nächsten Tag hinein. Das Haus reist mit: Du brauchst nur dein Handy und zehn Minuten. Die drei Live-Abende liegen als Aufzeichnung in deinem Haus.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Was passiert im Reading, und wann ist es?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Wir treffen uns auf Zoom, dreißig Minuten, nur du und ich, zwischen dem 1. und 20. Dezember. Den Termin wählst du gleich nach der Anmeldung. Das Reading ist eine Momentaufnahme: wo du am Ende dieses Jahres stehst und was dich in die zwölf Nächte begleitet. Es ist keine Vorhersage und ersetzt keine ärztliche oder therapeutische Behandlung. Ein verpasster Termin lässt sich nach dem 20. Dezember nicht nachholen.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Was ist das Los der Nacht?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>In jedem Raum liegt ein verdecktes Los. Du tippst darauf, und es dreht sich um. Es ist ein Satz zum Mitnehmen für diesen Monat, keine Vorhersage. Jedes Haus zieht zwölf verschiedene Lose, und alle stehen am Ende in deinem Jahresbuch.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Was sind die zwei Wege durch das Haus?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>In jedem Raum liegt eine Karte mit zwei Wegen. Auf dem Weg der Liebe bleibst du bei dir, wenn du liebst. Auf dem Weg der Ruhe sammelst du Kraft, wenn alles zu viel ist. Auf jedem wartet in jeder Nacht eine eigene Frage und eine Meditation von mir, zwischen drei und dreizehn Minuten lang. Du gehst einen Weg, beide oder keinen. Die zehn Minuten der Nacht bleiben, wie sie sind.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Muss ich meine Träume aufschreiben?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Nein. Dein Traumbuch öffnet sich an jedem Morgen um 6 Uhr und wartet. Ein Bild, ein Wort oder ein Gefühl reicht. Auch eine leere Seite ist in Ordnung.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Liest jemand, was ich schreibe?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Nein. Deine Antworten und deine Träume gehören dir. Ich lese sie nie, und es gibt keine Gruppe, in der etwas geteilt wird.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Was ist das Seminar „Manifestiere dein neues Jahr“?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Mein Seminar zum Jahreswechsel als Video, 76 Minuten lang. Es öffnet sich am 27. Dezember in deinem Haus. Dazu bekommst du ein Arbeitsheft mit 17 Seiten, zum Drucken oder zum Ausfüllen am Bildschirm. Du musst es nicht in einem Stück ansehen, das Haus merkt sich deine Stelle.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Muss ich räuchern?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Nein. Wer mag, findet in der Räucherkammer alles an einem Ort: was du brauchst, eine Einkaufsliste zum Ausdrucken und für jede Nacht ein Kraut. Wer lieber ohne Rauch durch das Haus geht, findet dort auch dafür einen Weg.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Kann ich in Raten zahlen?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Ja. Du wählst an der Kasse zwischen einer Zahlung von 290&nbsp;€ und zwei Raten zu je 145&nbsp;€. Die zweite Rate wird einen Monat nach der ersten abgebucht.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Brauche ich eine App?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Nein. Du bekommst einen persönlichen Link, ganz ohne Passwort. Das Haus öffnet sich am Handy und am Rechner.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Was passiert nach dem 6. Januar?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Dein Haus bleibt bis 31. Dezember 2027 offen. In jedem Monat öffnet sich die Tür dieses Monats noch einmal, mit deiner Antwort, deiner Gabe und zwei Sätzen von mir. Jede Nacht kannst du noch einmal gehen.</p></div></div></div><div class="faq-item"><button type="button" class="faq-frage" aria-expanded="false" onclick="var i=this.parentElement,a=i.querySelector('.faq-antwort'),o=i.classList.contains('offen'),l=i.parentElement.querySelectorAll('.faq-item.offen');for(var k=0;k<l.length;k++){l[k].classList.remove('offen');l[k].querySelector('.faq-antwort').style.maxHeight=null;l[k].querySelector('.faq-frage').setAttribute('aria-expanded','false');}if(!o){i.classList.add('offen');a.style.maxHeight=a.scrollHeight+'px';this.setAttribute('aria-expanded','true');}return false;">Ist das auch für Männer?</button><div class="faq-antwort"><div class="faq-antwort-inner"><p>Ja. Die Rauhnächte gehören allen, und im Winterhaus sind Frauen und Männer.</p></div></div></div></div>
+</div></section>
+
+<!-- ===== 18 · BEVOR DU GEHST ===== -->
+<section style="background:var(--dark)"><div class="schmal zentriert">
+  <span class="label">Bevor du gehst</span>
+  <p class="kern-satz" style="color:var(--weiss);margin-top:0">Die zwölf Nächte kommen so oder so. Die Frage ist nur, ob am 6. Januar etwas in deiner Hand liegt, das dein Jahr trägt.</p>
+  <p style="max-width:600px;margin:0 auto;color:rgba(255,255,255,.78)">Zwölf Abende, zehn Minuten, eine Stimme, die dich hindurchführt. Und ein Haus, das ein Jahr lang auf dich wartet.</p>
+</div></section>
+
+<!-- ===== 19 · KAUFBEREICH MIT P.S. ===== -->
+<section class="kaufbereich"><div class="schmal">
+  <span class="label">Das Winterhaus</span>
+  <p class="satz-gross">Zwölf Nächte, nach denen dein Jahr vor dir liegt</p>
+  <div class="kauf-karte">
+    <ul class="kauf-recap">
+      <li>Dein Akasha-Reading, 30 Minuten, 1. bis 20. Dezember</li>
+      <li>Drei Live-Abende: 21.12., 30.12. und 5.1., je 60 Minuten</li>
+      <li>Zwölf Nächte im Haus, Räucherkammer, 13 Wünsche, dein Jahresbuch</li>
+      <li>Neu: zwei Wege durch das Haus, Liebe und Ruhe, mit 24 Meditationen von mir</li>
+      <li>Neu: das Los der Nacht, dein Traumbuch und die Dreikönigstür</li>
+      <li>Neu: Seminar „Manifestiere dein neues Jahr“ mit Arbeitsheft</li>
+      <li>Zwölf Gaben, dein Begleitheft, „Die stillen Tage“ und die Monatstür 2027</li>
+    </ul>
+    <span class="label">Dein Platz im Winterhaus</span>
+    <div class="preis-zahl">290&nbsp;€</div>
+    <p class="preis-info">einmalig oder in zwei Raten zu je 145&nbsp;€</p>
+
+    <div class="knopf-zeile" style="margin-top:6px"><a href="#" onclick="document.getElementById('zum-checkout').scrollIntoView({behavior:'smooth'});return false;" class="cta-primaer">Ja, ich betrete das Winterhaus ↓</a></div>
+  </div>
+  <div class="ps-box">
+    <p><strong>P.S.</strong> Dein Reading findet vor den Nächten statt, und ich halte jedes selbst.</p>
+    <p><strong>P.P.S.</strong> Du bist unsicher, ob das Winterhaus zu dir passt? Schreib mir an <a href="mailto:susanne@your-balance.at" style="white-space:nowrap">susanne@your-balance.at</a>. Ich lese jede Nachricht selbst und sage dir ehrlich, was ich sehe.</p>
+  </div>
+</div></section>
+
+<div class="scroll-hinweis"><p>Sichere dir unten deinen Platz im Winterhaus ↓</p></div>
+<div id="zum-checkout"></div>
+
+</div>
+<!-- ENDE -->
