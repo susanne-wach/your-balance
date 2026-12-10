@@ -447,10 +447,80 @@
     ]
   }
   </script>
+
+  <!-- YB-STARTSEITE-BAUSTEINE START (Balken, Beweis, Treppe · 10.12.2026) -->
+  <style id="yb-bausteine">
+    .yb-balken { position: fixed; top: 0; left: 0; right: 0; z-index: 999; background: #3A1B30; color: #fff; border-bottom: 1px solid rgba(207,172,94,.5); transition: transform .35s ease; }
+    .yb-balken-in { max-width: 1320px; margin: 0 auto; padding: 10px 24px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 24px; text-align: center; }
+    .yb-balken .yb-k { font-size: 10px; font-weight: 600; letter-spacing: .34em; text-transform: uppercase; color: var(--gold-pale); }
+    .yb-balken p { font-family: var(--serif); font-size: 19px; line-height: 1.3; } .yb-balken p em { color: var(--gold-pale); }
+    .yb-balken .btn { padding: 9px 22px; font-size: 10px; }
+    body.yb-balken-an .nav { top: var(--yb-balken-h, 0px); }
+    body.yb-balken-an .hero { height: calc(100vh + var(--yb-balken-h, 0px)); min-height: calc(700px + var(--yb-balken-h, 0px)); }
+    body.yb-balken-weg .yb-balken { transform: translateY(-101%); } body.yb-balken-weg .nav { top: 0; }
+
+    .yb-beweis { background: var(--white); border-bottom: 1px solid rgba(207,172,94,.3); }
+    .yb-zahlen { display: grid; grid-template-columns: repeat(4,1fr); }
+    .yb-zahlen div { padding: 36px 20px; text-align: center; border-left: 1px solid rgba(207,172,94,.3); } .yb-zahlen div:first-child { border-left: 0; }
+    .yb-zahlen strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 46px; line-height: 1; color: var(--dark); }
+    .yb-zahlen strong small { font-size: 22px; color: var(--gold-text); }
+    .yb-zahlen span { display: block; margin-top: 10px; font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--text-light); }
+    .yb-stimmen { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 24px; padding: 48px 0 64px; align-items: stretch; }
+    .yb-stimmen h2 { font-family: var(--serif); font-weight: 300; font-size: 38px; line-height: 1.1; color: var(--dark); margin: 0 0 14px; }
+    .yb-stimmen .yb-l p { color: var(--text-mid); font-size: 15px; margin-bottom: 22px; }
+    .yb-link { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 3px; }
+    .yb-stimme { background: var(--cream); border: 1px solid rgba(207,172,94,.35); border-radius: 16px; padding: 28px 26px; display: flex; flex-direction: column; }
+    .yb-stimme .yb-s { color: var(--gold); letter-spacing: 3px; font-size: 15px; }
+    .yb-stimme q { font-family: var(--serif); font-style: italic; font-size: 23px; line-height: 1.35; color: var(--dark); margin: 12px 0 18px; quotes: '„' '“'; flex: 1; }
+    .yb-stimme cite { font-style: normal; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--text-light); }
+
+    .yb-kopf { text-align: center; max-width: 620px; margin: 0 auto 56px; } .yb-kopf p { color: var(--text-mid); margin-top: 16px; }
+    .yb-stufen { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; align-items: end; margin-bottom: 80px; }
+    .yb-stufe { background: var(--white); border: 1px solid rgba(207,172,94,.35); border-radius: 18px; padding: 32px 30px 30px; box-shadow: 0 14px 34px rgba(91,42,74,.06); }
+    .yb-stufe.zwei { padding-top: 52px; } .yb-stufe.drei { padding-top: 72px; background: var(--dark); border-color: var(--dark); color: #fff; }
+    .yb-stufe .yb-nr { font-family: var(--serif); font-style: italic; font-size: 46px; line-height: 1; color: var(--gold); }
+    .yb-stufe .eyebrow { margin: 14px 0 0; letter-spacing: .3em; } .yb-stufe.drei .eyebrow { color: var(--gold-pale); }
+    .yb-stufe h3 { font-family: var(--serif); font-weight: 400; font-size: 29px; line-height: 1.15; color: var(--dark); margin: 8px 0 10px; } .yb-stufe.drei h3 { color: #fff; }
+    .yb-stufe > p { font-size: 15px; color: var(--text-mid); margin-bottom: 16px; } .yb-stufe.drei > p { color: rgba(255,255,255,.82); }
+    .yb-stufe ul { list-style: none; margin: 0 0 24px; font-size: 14px; }
+    .yb-stufe li a { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(207,172,94,.3); color: inherit; text-decoration: none; }
+    .yb-stufe li b { font-weight: 600; white-space: nowrap; color: var(--gold-text); } .yb-stufe.drei li b { color: var(--gold-pale); }
+    @media (hover: hover) { .yb-stufe li a:hover { color: var(--gold-text); } .yb-stufe.drei li a:hover { color: var(--gold-pale); } }
+    @media (max-width: 900px) {
+      .yb-balken p { font-size: 16px; } .yb-balken .yb-k { display: none; } .yb-balken-in { padding: 8px 16px; gap: 6px 14px; }
+      .yb-zahlen { grid-template-columns: repeat(2,1fr); } .yb-zahlen div:nth-child(3) { border-left: 0; } .yb-zahlen div:nth-child(n+3) { border-top: 1px solid rgba(207,172,94,.3); }
+      .yb-zahlen div { padding: 26px 12px; } .yb-zahlen strong { font-size: 38px; }
+      .yb-stimmen, .yb-stufen { grid-template-columns: 1fr; } .yb-stimmen { padding: 36px 0 48px; }
+      .yb-stufe.zwei, .yb-stufe.drei { padding-top: 32px; } .yb-stufen { margin-bottom: 56px; }
+    }
+  </style>
+  <!-- YB-STARTSEITE-BAUSTEINE ENDE -->
 </head>
 <body>
 
 <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<!-- YB-BALKEN START · genau ein Angebot; data-bis = letzter Tag (JJJJ-MM-TT), danach blendet er sich selbst aus -->
+<div class="yb-balken" id="yb-balken" data-bis="">
+  <div class="yb-balken-in">
+    <span class="yb-k">Für deine Abende</span>
+    <p>Zurück zur Ruhe: <em>13 Meditationen</em>, wenn dein Kopf nicht aufhört</p>
+    <a class="btn btn-gold" href="https://your-balance.thrivecart.com/endlich-wieder-ruhig-einschlafen/" target="_blank" rel="noopener">Ansehen</a>
+  </div>
+</div>
+<script>
+  (function () {
+    var b = document.getElementById('yb-balken'); if (!b) return;
+    var bis = b.getAttribute('data-bis');
+    if (bis && new Date() > new Date(bis + 'T23:59:59')) { b.parentNode.removeChild(b); return; }
+    var mass = function () { document.documentElement.style.setProperty('--yb-balken-h', b.offsetHeight + 'px'); };
+    var roll = function () { document.body.classList.toggle('yb-balken-weg', window.scrollY > 60); };
+    document.body.classList.add('yb-balken-an'); mass(); roll();
+    window.addEventListener('resize', mass); window.addEventListener('load', mass);
+    window.addEventListener('scroll', roll, { passive: true });
+  })();
+</script>
+<!-- YB-BALKEN ENDE -->
 
 <!-- LOADER -->
 <div class="loader" id="loader">
@@ -545,6 +615,30 @@
     <span class="hero-scroll-text">Scroll</span>
   </div>
 </section>
+
+<!-- YB-BEWEIS START · Zahlen: „über 12 Jahre“ und Trustpilot wie im Abschnitt Stimmen; Zitate aus dem Testimonial-Pool -->
+<section class="yb-beweis" id="beweis">
+  <div class="container">
+    <div class="yb-zahlen">
+      <div><strong>12<small>+</small></strong><span>Jahre Praxis</span></div>
+      <div><strong>4,9<small> ★</small></strong><span>auf Trustpilot</span></div>
+      <div><strong>54</strong><span>Bewertungen</span></div>
+      <div><strong>3</strong><span>Methoden, ein Weg</span></div>
+    </div>
+    <div class="yb-stimmen">
+      <div class="yb-l">
+        <span class="eyebrow">In ihren Worten</span>
+        <h2>Was danach anders ist.</h2>
+        <p>Dipl. Energetikerin und Dipl. Kinesiologin, ThetaHealing® Practitioner, Akasha-Chronik-Medium. Praxis in Nüziders, Begleitung auch online.</p>
+        <a class="yb-link" href="#stimmen">Alle Stimmen lesen</a>
+      </div>
+      <div class="yb-stimme"><div class="yb-s" aria-label="5 von 5 Sternen">★★★★★</div><q>Brachte Klarheit, und es durfte etwas gehen, was nicht mehr zu mir gehört.</q><cite>Karin · Trustpilot</cite></div>
+      <div class="yb-stimme"><div class="yb-s" aria-label="5 von 5 Sternen">★★★★★</div><q>Sie hat dazu beigetragen, dass ich wieder in meiner Mitte bin.</q><cite>Markus · Trustpilot</cite></div>
+    </div>
+  </div>
+</section>
+<!-- YB-BEWEIS ENDE -->
+
 
 <!-- ════════════════════════════════════════════
      MARQUEE
@@ -1088,54 +1182,48 @@
 <section class="section" style="background:var(--cream);">
   <div class="container">
 
-    <div style="text-align:center;max-width:600px;margin:0 auto 64px;">
-      <span class="eyebrow" data-reveal>Dein nächster Schritt</span>
-      <div class="gold-line gold-line-center" data-reveal data-delay="1"></div>
-      <h2 class="h2" data-reveal data-delay="2">
-        Drei Wege.<br /><em>Ein Ziel.</em>
-      </h2>
+    <!-- YB-TREPPE START · Preise nur aus wissensbasis/02-angebote-preise/preisliste.md -->
+    <div class="yb-kopf" id="stufen">
+      <span class="eyebrow">Dein Weg mit mir</span>
+      <div class="gold-line gold-line-center"></div>
+      <h2 class="h2">Drei Stufen. <br /><em>Du wählst, wo du beginnst.</em></h2>
+      <p class="body">Manche fangen mit drei Minuten am Abend an. Andere wollen gleich ein Gespräch. Beides ist richtig.</p>
     </div>
 
-    <div class="cta-tiles-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:80px;" data-stagger>
-
-      <!-- Tile 1: Persönliche Begleitung -->
-      <div style="background:var(--cream-dark);border-radius:4px;padding:56px 48px;display:flex;flex-direction:column;min-height:360px;">
-        <h3 style="font-family:var(--serif);font-size:clamp(28px,3vw,40px);font-weight:300;color:var(--text);margin-bottom:24px;line-height:1.2;">Nervensystem-Coaching · <em>1:1-Begleitung</em></h3>
-        <p class="body" style="color:var(--text-mid);flex:1;margin-bottom:40px;">
-          Für Menschen,<br />
-          deren Körper und Nervensystem<br />
-          seit Langem unter Spannung stehen –<br />
-          und endlich Entlastung brauchen.
-        </p>
-        <a href="persoenliche-begleitung.html" class="btn btn-gold btn-arrow" data-magnetic style="align-self:flex-start;">Ich möchte Entlastung</a>
+    <div class="yb-stufen">
+      <div class="yb-stufe">
+        <div class="yb-nr">I</div><span class="eyebrow">Kostenlos</span>
+        <h3>Erst einmal ankommen</h3>
+        <p>Drei Minuten für den Abend, an dem dein Kopf nicht aufhört.</p>
+        <ul>
+          <li><a href="#meditation">3-Minuten-Meditation <b>gratis</b></a></li>
+          <li><a href="https://calendly.com/your-balance/info-gesprach-telefon" target="_blank" rel="noopener">Erstgespräch am Telefon, 15 Minuten <b>gratis</b></a></li>
+        </ul>
+        <a class="btn btn-outline btn-sm btn-arrow" href="#meditation">Meditation holen</a>
       </div>
-
-      <!-- Tile 2: Seelenpartner -->
-      <div style="background:var(--dark);border-radius:4px;padding:56px 48px;display:flex;flex-direction:column;min-height:360px;">
-        <h3 style="font-family:var(--serif);font-size:clamp(28px,3vw,40px);font-weight:300;color:var(--white);margin-bottom:24px;line-height:1.2;">Seelenpartner-Begleitung</h3>
-        <p class="body" style="color:rgba(255,255,255,0.6);flex:1;margin-bottom:40px;">
-          Für intensive Beziehungsdynamiken,<br />
-          tiefe Bindungsthemen<br />
-          und den Wunsch, endlich innerlich klar zu werden –<br />
-          über dich, über ihn, über die Verbindung.
-        </p>
-        <a href="seelenpartner.html" class="btn btn-ghost btn-arrow" data-magnetic style="align-self:flex-start;" rel="noopener">Ich möchte Klarheit</a>
+      <div class="yb-stufe zwei">
+        <div class="yb-nr">II</div><span class="eyebrow">In deinem Tempo</span>
+        <h3>Für dich allein</h3>
+        <p>Zum Hören, wann es für dich passt. Der Zugang bleibt.</p>
+        <ul>
+          <li><a href="https://your-balance.thrivecart.com/endlich-wieder-ruhig-einschlafen/" target="_blank" rel="noopener">Zurück zur Ruhe, 13 Meditationen <b>69 €</b></a></li>
+          <li><a href="https://your-balance.thrivecart.com/wendemoment/" target="_blank" rel="noopener">Wendemoment, 23 Lieder <b>27 €</b></a></li>
+        </ul>
+        <a class="btn btn-outline btn-sm btn-arrow" href="https://your-balance.thrivecart.com/endlich-wieder-ruhig-einschlafen/" target="_blank" rel="noopener">Zurück zur Ruhe ansehen</a>
       </div>
-
-      <!-- Tile 3: Zurück zur Ruhe (Meditationen) -->
-      <div style="background:var(--gold-ultra);border-radius:4px;padding:56px 48px;display:flex;flex-direction:column;min-height:360px;">
-        <h3 style="font-family:var(--serif);font-size:clamp(28px,3vw,40px);font-weight:300;color:var(--text);margin-bottom:24px;line-height:1.2;">„Zurück zur Ruhe“ · <em>Meditationen</em></h3>
-        <p class="body" style="color:var(--text-mid);flex:1;margin-bottom:16px;">
-          Für den Start in deinem Tempo:<br />
-          13 geführte Meditationen,<br />
-          mit denen dein System abends<br />
-          wieder abschalten lernt.
-        </p>
-        <p style="font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:28px;">Sofort verfügbar · 69 €</p>
-        <a href="https://your-balance.thrivecart.com/endlich-wieder-ruhig-einschlafen/" target="_blank" rel="noopener" class="btn btn-gold btn-arrow" data-magnetic style="align-self:flex-start;">Ich möchte Ruhe</a>
+      <div class="yb-stufe drei">
+        <div class="yb-nr">III</div><span class="eyebrow">Persönlich</span>
+        <h3>Mit mir an deiner Seite</h3>
+        <p>Wir schauen gemeinsam hin, online oder in meiner Praxis.</p>
+        <ul>
+          <li><a href="einzeltermine.html">Einzelsitzung, 60 Minuten <b>120 €</b></a></li>
+          <li><a href="nervensystem-reset.html">Nervensystem-Reset, 3 Sitzungen <b>330 €</b></a></li>
+          <li><a href="seelenpartner.html">Seelenpartner-Begleitung <b>ansehen</b></a></li>
+        </ul>
+        <a class="btn btn-gold btn-sm btn-arrow" href="https://calendly.com/your-balance/info-gesprach-telefon" target="_blank" rel="noopener">Erstgespräch ohne Druck</a>
       </div>
-
     </div>
+    <!-- YB-TREPPE ENDE -->
 
     <!-- Soft reassurance -->
     <div style="text-align:center;max-width:580px;margin:0 auto;" data-reveal>
@@ -1207,7 +1295,7 @@
 <!-- ════════════════════════════════════════════
      NEWSLETTER
 ════════════════════════════════════════════ -->
-<section class="newsletter-section">
+<section class="newsletter-section" id="meditation">
   <div class="container">
     <div class="newsletter-inner">
       <div class="newsletter-text">
