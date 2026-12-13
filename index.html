@@ -1481,7 +1481,7 @@
     if (gesehen && !probe) return;
     var offen = false;
     var zeig = function () { if (offen) return; offen = true; p.classList.add('an'); try { localStorage.setItem('yb-pop-winterhaus', '1'); } catch (e) {} };
-    var uhr = setTimeout(zeig, probe ? 300 : 20000);
+    var uhr = setTimeout(zeig, probe ? 300 : 10000);
     document.addEventListener('mouseout', function (e) { if (!e.relatedTarget && e.clientY <= 0) { clearTimeout(uhr); zeig(); } });
     p.addEventListener('click', function (e) { if (e.target === p) ybPopZu(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ybPopZu(); });
