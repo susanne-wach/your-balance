@@ -495,6 +495,18 @@
     }
   </style>
   <!-- YB-STARTSEITE-BAUSTEINE ENDE -->
+<style id="yb-hero-kopf-fix">
+  /* Hero: feste Höhe wird Mindesthöhe, der Inhalt hält Abstand zu Menü und Balken */
+  #home.hero { height: auto; min-height: max(100vh, 700px); }
+  body.yb-balken-an #home.hero { height: auto; min-height: max(calc(100vh + var(--yb-balken-h, 0px)), calc(700px + var(--yb-balken-h, 0px))); }
+  #home .hero-content { padding-top: calc(104px + var(--yb-balken-h, 0px)); padding-bottom: 36px; }
+  /* Überschrift richtet sich auch nach der Fensterhöhe, damit der Knopf im ersten Bild bleibt */
+  #home .hero-headline { font-size: clamp(44px, min(6vw, 8vh), 88px); margin-bottom: 18px; }
+  #home .hero-signature { font-size: clamp(20px, 3vh, 28px); margin-bottom: 14px; }
+  #home .hero-body { margin-bottom: 30px; }
+  #home .hero-meta { margin-top: 22px; }
+  @media (max-width: 768px) { #home .hero-content { padding-top: calc(100px + var(--yb-balken-h, 0px)); } }
+</style>
 </head>
 <body>
 
