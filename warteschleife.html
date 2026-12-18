@@ -484,5 +484,16 @@ p{margin:0 0 1rem}
 
 </main>
 
+<script>
+/* Herkunft merken: nur wenn der Link utm_source=tiktok enthält, geht „tiktok“ als Lead-Quelle (Feld 25) an ActiveCampaign. */
+(function(){
+  try{
+    if((new URLSearchParams(location.search).get('utm_source')||'').toLowerCase()!=='tiktok') return;
+    document.querySelectorAll('form.formular').forEach(function(f){
+      var i=document.createElement('input'); i.type='hidden'; i.name='field[25]'; i.value='tiktok'; f.appendChild(i);
+    });
+  }catch(e){ /* darf das Formular nie stören */ }
+})();
+</script>
 </body>
 </html>
