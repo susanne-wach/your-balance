@@ -512,27 +512,6 @@
 
 <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-<!-- YB-BALKEN START · genau ein Angebot; data-bis = letzter Tag (JJJJ-MM-TT), danach blendet er sich selbst aus -->
-<div class="yb-balken" id="yb-balken" data-bis="2026-12-20">
-  <div class="yb-balken-in">
-    <span class="yb-k">Rauhnächte 2026</span>
-    <p>Das Winterhaus: <em>zwölf Nächte</em>, in denen ich mit dir gehe · Anmeldung bis Sonntag, 20. Dezember</p>
-    <a class="btn btn-gold" href="https://your-balance.thrivecart.com/winterhaus/" target="_blank" rel="noopener">Ins Winterhaus</a>
-  </div>
-</div>
-<script>
-  (function () {
-    var b = document.getElementById('yb-balken'); if (!b) return;
-    var bis = b.getAttribute('data-bis');
-    if (bis && new Date() > new Date(bis + 'T23:59:59')) { b.parentNode.removeChild(b); return; }
-    var mass = function () { document.documentElement.style.setProperty('--yb-balken-h', b.offsetHeight + 'px'); };
-    var roll = function () { document.body.classList.toggle('yb-balken-weg', window.scrollY > 60); };
-    document.body.classList.add('yb-balken-an'); mass(); roll();
-    window.addEventListener('resize', mass); window.addEventListener('load', mass);
-    window.addEventListener('scroll', roll, { passive: true });
-  })();
-</script>
-<!-- YB-BALKEN ENDE -->
 
 <!-- LOADER -->
 <div class="loader" id="loader">
@@ -561,7 +540,6 @@
         <ul class="nav-sub">
           <li><a href="einzeltermine.html">Persönlicher Termin</a></li>
           <li><a href="nervensystem-reset.html">Nervensystem-Reset</a></li>
-          <li><a href="https://your-balance.thrivecart.com/winterhaus/" target="_blank" rel="noopener">Das Winterhaus · Rauhnächte</a></li>
           <li><a href="https://your-balance.thrivecart.com/wendemoment/" target="_blank" rel="noopener">Wendemoment · 23 Lieder</a></li>
           <li><a href="online-kurse-fuer-innere-regulation-beziehungsklaerung.html">Online-Kurse</a></li>
           <li><a href="online-kurse-seelenpartner-beziehungsprozesse.html">Seelenpartner-Kurse</a></li>
@@ -684,36 +662,6 @@
 <!-- ════════════════════════════════════════════
      INTRO: Du trägst das schon lange
 ════════════════════════════════════════════ -->
-<!-- WINTER-BAND START · Das Winterhaus, gilt bis Januar 2027; entfernen mit homepage_verlinken.py --entfernen -->
-<section id="winter" style="background:var(--dark);padding:96px 0;position:relative;overflow:hidden;">
-  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(207,172,94,0.16) 0%,rgba(207,172,94,0) 60%);pointer-events:none;"></div>
-  <div class="container" style="text-align:center;max-width:880px;position:relative;">
-    <span class="eyebrow" data-reveal style="color:var(--gold-pale);">Neu in diesem Winter · 21. Dezember bis 6. Januar</span>
-    <div class="gold-line gold-line-center" data-reveal data-delay="1"></div>
-    <h2 class="h2" data-reveal data-delay="2" style="color:var(--white);margin-bottom:22px;">
-      Das Winterhaus. <br /><em style="color:var(--gold-pale);">Die Rauhnächte, durch die dich jemand&nbsp;begleitet.</em>
-    </h2>
-    <div data-reveal data-delay="3" style="max-width:300px;margin:6px auto 12px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid rgba(207,172,94,0.45);box-shadow:0 24px 60px rgba(0,0,0,0.45);background:#19132f;">
-      <video controls playsinline preload="none" poster="assets/images/winterhaus/blick-ins-haus-poster.jpg" style="display:block;width:100%;height:100%;object-fit:cover;"><source src="assets/video/winterhaus-blick-ins-haus.mp4" type="video/mp4" />Dein Browser kann das Video nicht abspielen.</video>
-    </div>
-    <p data-reveal data-delay="3" style="font-family:var(--sans);font-size:12px;letter-spacing:0.4px;color:var(--gold-pale);margin:0 0 30px;">
-      Eine Minute mit Ton: Das alles wartet in deinem Winterhaus
-    </p>
-    <p class="body" data-reveal data-delay="3" style="color:rgba(255,255,255,0.72);max-width:660px;margin:0 auto 14px;line-height:1.85;">
-      Zwölf Nächte, zehn Minuten am Abend: Jede Nacht um 19 Uhr öffnet sich eine Tür, dahinter meine Stimme, eine Frage und deine Botschaft für die Nacht.
-      Davor dein Akasha-Reading, dazu drei Live-Abende, dein Traumbuch und mein Seminar „Manifestiere dein neues Jahr“.
-      Neu: zwei Wege durch das Haus, der Weg der Liebe und der Weg der Ruhe.
-      Und am 6. Januar hältst du dein Jahr in der Hand.
-    </p>
-    <p data-reveal data-delay="3" style="font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.7);margin:0 0 32px;">
-      Online · Anmeldung bis Sonntag, 20. Dezember · auch in zwei Raten
-    </p>
-    <div data-reveal data-delay="4" style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;">
-      <a href="https://your-balance.thrivecart.com/winterhaus/" target="_blank" rel="noopener" class="btn btn-gold btn-arrow" data-magnetic>Zum Winterhaus</a>
-    </div>
-  </div>
-</section>
-<!-- WINTER-BAND ENDE -->
 <section class="section" id="intro" style="background:var(--cream);">
   <div class="container">
     <div class="intro-grid">
@@ -1454,51 +1402,5 @@
 </button>
 
 <script src="assets/js/main.js"></script>
-<!-- YB-POPUP START · Winterhaus, schaltet sich nach data-bis von selbst ab -->
-<style id="yb-popup-stil">
-  .yb-pop { position: fixed; inset: 0; z-index: 9999; display: none; align-items: center; justify-content: center; padding: 20px; background: rgba(30,8,22,.72); backdrop-filter: blur(3px); }
-  .yb-pop.an { display: flex; animation: ybPopEin .35s ease-out; }
-  @keyframes ybPopEin { from { opacity: 0; } to { opacity: 1; } }
-  .yb-pop-karte { position: relative; width: min(860px, 100%); max-height: 92vh; overflow: auto; background: #4a1733; border: 1px solid rgba(212,175,106,.55); border-radius: 18px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
-  .yb-pop-karte img { display: block; width: 100%; height: auto; border-radius: 18px 18px 0 0; }
-  .yb-pop-text { padding: 22px 26px 26px; text-align: center; color: #f9f5ee; }
-  .yb-pop-text p { margin: 0 0 16px; font-size: 16px; line-height: 1.55; color: rgba(249,245,238,.9); }
-  .yb-pop-text small { display: block; margin-top: 12px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #d4af6a; }
-  .yb-pop-zu { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgba(30,8,22,.7); color: #f9f5ee; font-size: 24px; line-height: 1; cursor: pointer; }
-  @media (max-width: 700px) { .yb-pop-text { padding: 18px 18px 22px; } .yb-pop-text p { font-size: 15px; } }
-  @media (prefers-reduced-motion: reduce) { .yb-pop.an { animation: none; } }
-</style>
-<div class="yb-pop" id="yb-pop" data-bis="2026-12-20" role="dialog" aria-modal="true" aria-label="Das Winterhaus">
-  <div class="yb-pop-karte">
-    <button class="yb-pop-zu" type="button" aria-label="Schließen" onclick="ybPopZu()">×</button>
-    <picture>
-      <source media="(max-width: 700px)" srcset="assets/images/winterhaus/kasse-neu-samt-hoch.webp">
-      <img src="assets/images/winterhaus/kasse-neu-samt-quer.webp" alt="Das Winterhaus: Zwölf Nächte. Ein Haus." loading="lazy">
-    </picture>
-    <div class="yb-pop-text">
-      <p>Am 21. Dezember eröffnen wir live zur Sonnwende. Danach zwölf Nächte, zehn Minuten am Abend, und ich gehe mit dir durch jede davon.</p>
-      <a class="btn btn-gold" href="https://your-balance.thrivecart.com/winterhaus/" target="_blank" rel="noopener" onclick="ybPopZu()">Ins Winterhaus</a>
-      <small>Anmeldung bis Sonntag, 20. Dezember</small>
-    </div>
-  </div>
-</div>
-<script>
-  function ybPopZu() { var p = document.getElementById('yb-pop'); if (p) p.classList.remove('an'); }
-  (function () {
-    var p = document.getElementById('yb-pop'); if (!p) return;
-    var bis = p.getAttribute('data-bis');
-    if (bis && new Date() > new Date(bis + 'T23:59:59')) { p.parentNode.removeChild(p); return; }
-    var probe = /[?&]popup=1/.test(location.search), gesehen = false;
-    try { gesehen = localStorage.getItem('yb-pop-winterhaus') === '1'; } catch (e) {}
-    if (gesehen && !probe) return;
-    var offen = false;
-    var zeig = function () { if (offen) return; offen = true; p.classList.add('an'); try { localStorage.setItem('yb-pop-winterhaus', '1'); } catch (e) {} };
-    var uhr = setTimeout(zeig, probe ? 300 : 10000);
-    document.addEventListener('mouseout', function (e) { if (!e.relatedTarget && e.clientY <= 0) { clearTimeout(uhr); zeig(); } });
-    p.addEventListener('click', function (e) { if (e.target === p) ybPopZu(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ybPopZu(); });
-  })();
-</script>
-<!-- YB-POPUP ENDE -->
 </body>
 </html>
